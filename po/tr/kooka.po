@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: playground-graphics-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:55+0000\n"
-"PO-Revision-Date: 2026-11-18 19:27+0300\n"
+"PO-Revision-Date: 2026-11-23 18:14+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -862,7 +862,7 @@ msgstr "Tam Yerleşim Algılama"
 #: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:183
 #, kde-format
 msgid "(default)"
-msgstr "(öntanımlı)"
+msgstr "(varsayılan)"
 
 #: ../plugins/ocr/ocrad/ocrocradengine.cpp:244
 #: ../plugins/ocr/tesseract/ocrtesseractengine.cpp:157
@@ -2019,7 +2019,7 @@ msgid ""
 "<div>Check this if you want to always use the image save assistant, even if "
 "there is a default format for the image type.</div>"
 msgstr ""
-"<div>Görsel türü için öntanımlı bir biçim olsa bile, her zaman görüntü "
+"<div>Görsel türü için varsayılan bir biçim olsa bile, her zaman görüntü "
 "koruma asistanını kullanmak istiyorsanız bunu işaretleyin.</div>"
 
 #. i18n: ectx: label, entry (SaverAskForFilename), group (Files)
@@ -2159,7 +2159,7 @@ msgid ""
 msgstr ""
 "<div>Bu boyuttan küçük olan kümeler gürültü olarak kabul edilir ve dikkate "
 "alınmaz. 0, toz bulutlarını dikkate alma anlamına gelir. −1, kendiliğinden "
-"algılar. Öntanımlı değer 10’dur.</div>"
+"algılar. Varsayılan değer 10’dur.</div>"
 
 #. i18n: ectx: label, entry (OcrGocrGrayLevel), group (gocr)
 #: kookasettings.kcfg:211
@@ -2191,7 +2191,7 @@ msgid ""
 "0 which means to automatically detect spacing.</div>"
 msgstr ""
 "<div>Karakterler arasındaki boşluğun sözcük aralıklandırması olarak "
-"sayılması gereken minimum aralık. Öntanımlı 0, otomatik algılama anlamına "
+"sayılması gereken minimum aralık. Varsayılan 0, otomatik algılama anlamına "
 "gelmektedir.</div>"
 
 #. i18n: ectx: label, entry (OcrGocrCertainty), group (gocr)
@@ -2207,8 +2207,8 @@ msgid ""
 "<div>The acceptance certainty threshold for recognition, characters with a "
 "lower certainty are considered to be unknown. The default is 95.</div>"
 msgstr ""
-"<div>Gri piksellerin siyah olarak kabul edilecek olan eşik değeri. Öntanımlı "
-"değer 160’tır.</div>"
+"<div>Gri piksellerin siyah olarak kabul edilecek olan eşik değeri. "
+"Varsayılan değer 160’tır.</div>"
 
 #. i18n: ectx: label, entry (ocrOcradLayoutDetection), group (ocrad)
 #: kookasettings.kcfg:238
