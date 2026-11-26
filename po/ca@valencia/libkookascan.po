@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kooka\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:55+0000\n"
-"PO-Revision-Date: 2026-09-06 16:34+0200\n"
+"PO-Revision-Date: 2026-11-20 16:48+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
@@ -415,22 +415,22 @@ msgstr "Ampliació de la imatge"
 #: imgscaledialog.cpp:68
 #, kde-format
 msgid "25 %"
-msgstr "25%"
+msgstr "25 %"
 
 #: imgscaledialog.cpp:75
 #, kde-format
 msgid "50 %"
-msgstr "50%"
+msgstr "50 %"
 
 #: imgscaledialog.cpp:82
 #, kde-format
 msgid "75 %"
-msgstr "75%"
+msgstr "75 %"
 
 #: imgscaledialog.cpp:89
 #, kde-format
 msgid "&100 %"
-msgstr "&100%"
+msgstr "&100 %"
 
 #: imgscaledialog.cpp:101
 #, kde-format
@@ -440,17 +440,17 @@ msgstr "150&%"
 #: imgscaledialog.cpp:108
 #, kde-format
 msgid "200 %"
-msgstr "200%"
+msgstr "200 %"
 
 #: imgscaledialog.cpp:115
 #, kde-format
 msgid "300 %"
-msgstr "300%"
+msgstr "300 %"
 
 #: imgscaledialog.cpp:122
 #, kde-format
 msgid "400 %"
-msgstr "400%"
+msgstr "400 %"
 
 #: imgscaledialog.cpp:137
 #, kde-format
@@ -935,7 +935,7 @@ msgctxt "@info"
 msgid ""
 "Multiple scans are enabled.<nl/><link url=\"1\">Do not show again</link>"
 msgstr ""
-"S'han activat diverses escaneigs.<nl/><link url=\"1\">No ho tornes a "
+"S'han activat diversos escaneigs.<nl/><link url=\"1\">No ho tornes a "
 "mostrar</link>"
 
 #: scanparams.cpp:175
@@ -1289,8 +1289,8 @@ msgid ""
 "<div>Select whether a scan of the empty scanner glass results in a black or "
 "a white image</div>"
 msgstr ""
-"<div>Trieu si un escaneig amb la safata d'escaneig buida resultarà en una "
-"imatge en negre o en blanc</div>"
+"<div>Trieu si un escaneig amb la safata d'escaneig buida donarà com a "
+"resultat una imatge negra o blanca</div>"
 
 #: scansizeselector.cpp:57
 #, kde-format
