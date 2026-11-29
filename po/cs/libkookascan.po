@@ -2,31 +2,32 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Vít Pelčák <vit@pelcak.org>, 2011, 2012, 2013, 2017.
 # SPDX-FileCopyrightText: 2021, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:55+0000\n"
-"PO-Revision-Date: 2024-05-30 09:28+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-11-29 00:46+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.02.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Vít Pelčák"
+msgstr "Vít Pelčák,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "vit@pelcak.org"
+msgstr "vit@pelcak.org,libor.filipek@gmail.com"
 
 #: ../libdialogutil/imagefilter.cpp:85
 #, kde-format
@@ -50,6 +51,13 @@ msgid ""
 "<link url=\"?2\">locating devices</link>, <link url=\"?3\">HP scanners</"
 "link>, <link url=\"?4\">device not found</link>."
 msgstr ""
+"Pokud nebyl váš skener automaticky rozpoznán, můžete jej zde zadat. "
+"<interface>Skenovací zařízení</interface> je název zařízení v podpůrné "
+"vrstvě SANE. Položky <interface>Výrobce</interface>, <interface>Typ</"
+"interface> a <interface>Popis</interface> lze později použít k identifikaci "
+"skeneru.<nl/><nl/>Další informace o <link url=\"?1\">podpůrných vrstvách "
+"SANE</link>, <link url=\"?2\">vyhledávání zařízení</link>, <link url=\"?"
+"3\">skenerech HP</link>, <link url=\"?4\">nenalezeném zařízení</link>."
 
 #: adddevicedialog.cpp:77
 #, kde-format
@@ -86,6 +94,11 @@ msgid ""
 "\">sane(7)</link> or <link url=\"man:/sane-dll\">sane&#8209;dll(5)</link> "
 "for more information on available backends and the format of device names."
 msgstr ""
+"<interface>Skenovací zařízení</interface> by mělo být názvem podpůrné vrstvy "
+"(s volitelnými parametry), kterou systém SANE rozpozná. Další informace o "
+"dostupných podpůrných vrstvách a formátu názvů zařízení najdete v <link url="
+"\"man:/sane\">sane(7)</link> nebo <link url=\"man:/sane-dll\">sane&#8209;"
+"dll(5)</link>."
 
 #: adddevicedialog.cpp:134
 #, kde-kuit-format
@@ -98,6 +111,13 @@ msgid ""
 "<icode>&#8209;L</icode> option for network scanners. If the scanner is "
 "found, then enter the device name displayed by these commands."
 msgstr ""
+"Chcete-li zjistit informace, které je třeba zde zadat, zkuste zařízení "
+"vyhledat pomocí příkazu <link url=\"man:/sane-find-scanner\">sane&#8209; "
+"find&#8209;scanner(1)</link> pro skenery připojené přes SCSI, USB nebo "
+"paralelní port, případně pomocí příkazu <link url=\"man:/scanimage"
+"\">scanimage(1)</link> s volbou <icode>&#8209;L</icode> pro síťové skenery. "
+"Pokud se skener podaří najít, zadejte název zařízení zobrazený těmito "
+"příkazy."
 
 #: adddevicedialog.cpp:143
 #, kde-kuit-format
@@ -110,6 +130,13 @@ msgid ""
 "the scanner is found by HPLIP, then the device name <icode>hp:</icode> that "
 "it displays needs to be replaced by <icode>hpaio:</icode> for SANE."
 msgstr ""
+"V případě USB nebo síťového skeneru HP využívajícího <link url=\"http://"
+"hplip.sourceforge.net/\">HPLIP</link> zkuste k jeho vyhledání použít příkaz "
+"<command>hp&#8209; probe</command> k jeho vyhledání, například "
+"<icode>hp&#8209;probe&#8209;b&nbsp;usb</icode> nebo <icode>hp&#8209;"
+"probe&#8209;b&nbsp;net</icode>. Vezměte na vědomí, že pokud HPLIP skener "
+"najde, je třeba název zařízení <icode>hp:</icode>, který se zobrazí, "
+"nahradit pro SANE za <icode>hpaio:</icode>."
 
 #: adddevicedialog.cpp:152
 #, kde-kuit-format
@@ -119,6 +146,10 @@ msgid ""
 "by SANE. Check the SANE documentation for a <link url=\"http://www.sane-"
 "project.org/sane-supported-devices.html\">list of supported devices</link>."
 msgstr ""
+"Pokud tyto příkazy nedokážou váš skener najít, je možné, že SANE jej "
+"nepodporuje. V dokumentaci k SANE najdete <link url=\"http://www.sane-"
+"project.org/sane-supported-devices.html\">seznam podporovaných zařízení</"
+"link>."
 
 #: autoselectbar.cpp:56
 #, kde-kuit-format
@@ -130,19 +161,19 @@ msgstr "<subtitle>Automaticky vybrat</subtitle>"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This is the grayscale value of the selected threshold"
-msgstr ""
+msgstr "Toto je hodnota ve stupních šedi pro zvolenou prahovou hodnotu"
 
 #: autoselectbar.cpp:90
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Perform the auto-detection again"
-msgstr ""
+msgstr "Znovu provést automatickou detekci"
 
 #: autoselectbar.cpp:97
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Advanced settings for auto-detection"
-msgstr ""
+msgstr "Pokročilá nastavení pro automatickou detekci"
 
 #: autoselectdialog.cpp:56
 #, kde-format
@@ -173,7 +204,7 @@ msgstr "Následující strana"
 #: continuescandialog.cpp:63
 #, kde-format
 msgid "Start Scan"
-msgstr "Spustit vyhledávání"
+msgstr "Spustit skenování"
 
 #: continuescandialog.cpp:72
 #, kde-kuit-format
@@ -183,11 +214,15 @@ msgid ""
 ">Prepare the page and then use <interface>Start&nbsp;Scan</interface> to "
 "scan it,<nl/>or <interface>Cancel</interface> to cancel the scan."
 msgstr ""
+"<emphasis strong=\"1\">Připraveno ke skenování první stránky</emphasis>%1..."
+"<nl/><nl/>Připravte stránku a poté ji naskenujte pomocí tlačítka "
+"<interface>Spustit skenování</interface>,<nl/>nebo skenování zrušte pomocí "
+"tlačítka <interface>Zrušit</interface>."
 
 #: continuescandialog.cpp:80
 #, kde-format
 msgid "Scan Next"
-msgstr ""
+msgstr "Skenovat další"
 
 #: continuescandialog.cpp:84
 #, kde-kuit-format
@@ -197,6 +232,10 @@ msgid ""
 ">Prepare the next page and then use <interface>Scan&nbsp;Next</interface> to "
 "scan it,<nl/>or <interface>Finish</interface> to end the scan batch."
 msgstr ""
+"<emphasis strong=\"1\">Připraveno ke skenování další stránky</emphasis>%1..."
+"<nl/><nl/>Připravte další stránku a poté ji naskenujte pomocí tlačítka "
+"<interface>Skenovat další</interface>,<nl/>nebo kliknutím na "
+"<interface>Dokončit</interface> ukončete celý proces skenování."
 
 #: continuescandialog.cpp:93
 #, kde-kuit-format
@@ -207,6 +246,11 @@ msgid ""
 "scan it,<nl/>or <interface>Finish</interface> to end the scan batch or "
 "<interface>Cancel</interface> to cancel the entire scan."
 msgstr ""
+"<emphasis strong=\"1\">Připraveno ke skenování další stránky</emphasis>%1..."
+"<nl/><nl/>Připravte další stránku a poté ji naskenujte pomocí tlačítka "
+"<interface>Naskenovat další</interface>,<nl/>nebo tlačítka "
+"<interface>Dokončit</interface> pro ukončení skenovací dávky, případně "
+"tlačítka <interface>Zrušit</interface> pro zrušení celého skenování."
 
 #: continuescandialog.cpp:107
 #, kde-kuit-format
@@ -217,11 +261,15 @@ msgid ""
 "interface> to scan it immediately<nl/>or <interface>Cancel</interface> to "
 "cancel the scan."
 msgstr ""
+"<emphasis strong=\"1\">Čeká se na naskenování první stránky</emphasis>%1..."
+"<nl/><nl/>Připravte stránku a počkejte, nebo použijte tlačítko "
+"<interface>Spustit skenování</interface> pro okamžité naskenování<nl/>nebo "
+"tlačítko <interface>Zrušit</interface> pro zrušení skenování."
 
 #: continuescandialog.cpp:115
 #, kde-format
 msgid "Scan Now"
-msgstr ""
+msgstr "Skenovat nyní"
 
 #: continuescandialog.cpp:119
 #, kde-kuit-format
@@ -232,6 +280,10 @@ msgid ""
 "interface> to scan it immediately<nl/>or <interface>Finish</interface> to "
 "end the scan batch."
 msgstr ""
+"<emphasis strong=\"1\">Čeká se na naskenování další stránky</emphasis>%1..."
+"<nl/><nl/>Připravte další stránku a počkejte, nebo použijte tlačítko "
+"<interface>Skenovat nyní</interface> pro okamžité naskenování<nl/>nebo "
+"tlačítko <interface>Dokončit</interface> pro ukončení dávkového skenování."
 
 #: continuescandialog.cpp:128
 #, kde-kuit-format
@@ -243,6 +295,11 @@ msgid ""
 "end the scan batch or <interface>Cancel</interface> to cancel the entire "
 "scan."
 msgstr ""
+"<emphasis strong=\"1\">Čeká se na naskenování další stránky</emphasis>%1..."
+"<nl/><nl/>Připravte další stránku a počkejte, nebo použijte "
+"<interface>Skenovat nyní</interface> pro okamžité naskenování<nl/>nebo "
+"<interface>Dokončit</interface> pro ukončení dávky skenování, případně "
+"<interface>Zrušit</interface> pro zrušení celého skenování."
 
 #: continuescandialog.cpp:142
 #, kde-format
@@ -258,14 +315,14 @@ msgstr "Dokončit"
 #, kde-format
 msgid " (%1 second)"
 msgid_plural " (%1 seconds)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] " (%1 sekunda)"
+msgstr[1] " (%1 sekundy)"
+msgstr[2] " (%1 sekund)"
 
 #: continuescandialog.cpp:254
 #, kde-format
 msgid " (Paused)"
-msgstr ""
+msgstr " (Pozastaveno)"
 
 #: deviceselector.cpp:58
 #, kde-format
@@ -275,22 +332,22 @@ msgstr "Vybrat"
 #: deviceselector.cpp:59
 #, kde-format
 msgid "Select Scan Device"
-msgstr ""
+msgstr "Vybrat skenovací zařízení"
 
 #: deviceselector.cpp:71
 #, kde-format
 msgid "Available Scanners:"
-msgstr ""
+msgstr "Dostupné skenery:"
 
 #: deviceselector.cpp:82
 #, kde-format
 msgid "Always use this device at startup"
-msgstr ""
+msgstr "Toto zařízení vždy použít při spuštění"
 
 #: gammadialog.cpp:53
 #, kde-format
 msgid "Edit Gamma Table"
-msgstr ""
+msgstr "Upravit tabulku gama"
 
 #: gammadialog.cpp:61
 #, kde-format
@@ -310,12 +367,12 @@ msgstr "Gama"
 #: gammadialog.cpp:95
 #, kde-format
 msgid "This gamma table is passed to the scanner hardware."
-msgstr ""
+msgstr "Tato gama tabulka se předává hardwaru skeneru."
 
 #: imagecanvas.cpp:785
 #, kde-format
 msgid "Fit Best"
-msgstr ""
+msgstr "Nejlepší přizpůsobení"
 
 #: imagecanvas.cpp:786
 #, kde-format
@@ -330,12 +387,12 @@ msgstr "Přizpůsobit šířce"
 #: imagecanvas.cpp:788
 #, kde-format
 msgid "Fit Height"
-msgstr ""
+msgstr "Přizpůsobit výšce"
 
 #: imagecanvas.cpp:789
 #, kde-format
 msgid "Zoom %1%"
-msgstr ""
+msgstr "Přiblížení %1%"
 
 #: imagecanvas.cpp:790
 #, kde-format
@@ -345,7 +402,7 @@ msgstr "Neznámé"
 #: imagecanvas.cpp:888
 #, kde-format
 msgid "%1x%2 pix, %3 bpp"
-msgstr ""
+msgstr "%1x%2 pix, %3 bpp"
 
 #: imgscaledialog.cpp:51
 #, kde-format
@@ -400,12 +457,12 @@ msgstr "Vlastní:"
 #: kscancontrols.cpp:67
 #, kde-format
 msgid "(Unknown)"
-msgstr ""
+msgstr "(Neznámé)"
 
 #: kscancontrols.cpp:170
 #, kde-format
 msgid "Reset this setting to its standard value, %1"
-msgstr ""
+msgstr "Obnovit toto nastavení na výchozí hodnotu, %1"
 
 #: kscancontrols.cpp:422
 #, kde-format
@@ -415,18 +472,18 @@ msgstr "Obrázky PNM (*.pnm *.pbm *.pgm *.ppm)"
 #: kscandevice.cpp:296
 #, kde-format
 msgid "No scanner selected"
-msgstr ""
+msgstr "Není vybrán žádný skener"
 
 #: kscandevice.cpp:1938
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The scanner<nl/><icode>%1</icode><nl/>requires authentication."
-msgstr ""
+msgstr "Skener<nl/><icode>%1</icode><nl/>vyžaduje ověření."
 
 #: kscandevice.cpp:1939
 #, kde-format
 msgid "Scanner Authentication"
-msgstr ""
+msgstr "Ověření skeneru"
 
 #: kscandevice.cpp:1983
 #, kde-format
@@ -451,17 +508,17 @@ msgstr "Zařízení nelze otevřít"
 #: kscandevice.cpp:1987
 #, kde-format
 msgid "sane_control_option() failed"
-msgstr ""
+msgstr "sane_control_option() selhalo"
 
 #: kscandevice.cpp:1988
 #, kde-format
 msgid "Error while scanning"
-msgstr ""
+msgstr "Chyba při skenování"
 
 #: kscandevice.cpp:1989
 #, kde-format
 msgid "Empty picture"
-msgstr ""
+msgstr "Prázdný obrázek"
 
 #: kscandevice.cpp:1990
 #, kde-format
@@ -471,7 +528,7 @@ msgstr "Nedostatek paměti"
 #: kscandevice.cpp:1991
 #, kde-format
 msgid "Needs reload"
-msgstr ""
+msgstr "Je třeba znovu načíst"
 
 #: kscandevice.cpp:1992
 #, kde-format
@@ -481,7 +538,7 @@ msgstr "Zrušeno"
 #: kscandevice.cpp:1993
 #, kde-format
 msgid "Not active"
-msgstr ""
+msgstr "Není aktivní"
 
 #: kscandevice.cpp:1994
 #, kde-format
@@ -491,17 +548,17 @@ msgstr "Nepodporováno"
 #: kscandevice.cpp:1995
 #, kde-format
 msgid "ADF no document loaded"
-msgstr ""
+msgstr "ADF nenačetl žádný dokument"
 
 #: kscandevice.cpp:1996
 #, kde-format
 msgid "ADF empty"
-msgstr ""
+msgstr "ADF je prázdný"
 
 #: kscandevice.cpp:1997
 #, kde-format
 msgid "Not accepted"
-msgstr ""
+msgstr "Nepřijato"
 
 #: kscandevice.cpp:1998
 #, kde-format
@@ -516,7 +573,7 @@ msgstr "pixelů"
 #: kscanoption.cpp:1028
 #, kde-format
 msgid "bits"
-msgstr ""
+msgstr "bity"
 
 #: kscanoption.cpp:1029
 #, kde-format
@@ -538,125 +595,127 @@ msgstr "%"
 msgid "µsec"
 msgstr "µsec"
 
+# žádné parametry funkce v inspektoru funkcí
 #: multiscandialog.cpp:56
 #, kde-format
 msgctxt "@item:inlistbox no rotation"
 msgid "None"
-msgstr ""
+msgstr "Nic"
 
 #: multiscandialog.cpp:57
 #, kde-format
 msgctxt "@item:inlistbox rotation 90 degrees"
 msgid "90°"
-msgstr ""
+msgstr "90°"
 
 #: multiscandialog.cpp:58
 #, kde-format
 msgctxt "@item:inlistbox rotation 180 degrees"
 msgid "180°"
-msgstr ""
+msgstr "180°"
 
 #: multiscandialog.cpp:59
 #, kde-format
 msgctxt "@item:inlistbox rotation 270 degrees"
 msgid "270°"
-msgstr ""
+msgstr "270°"
 
 #: multiscandialog.cpp:71
 #, kde-format
 msgid "ADF & Multiple Scan Options"
-msgstr ""
+msgstr "ADF a různé možnosti skenování"
 
 #: multiscandialog.cpp:87
 #, kde-format
 msgid "Scan source:"
-msgstr ""
+msgstr "Zdroj skenování:"
 
 #: multiscandialog.cpp:96
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the scan source"
-msgstr ""
+msgstr "Vyberte zdroj skenování"
 
 #: multiscandialog.cpp:116
 #, kde-format
 msgid "Scan and ADF"
-msgstr ""
+msgstr "Skenování a ADF"
 
 #: multiscandialog.cpp:126
 #, kde-format
 msgid "Single scan"
-msgstr ""
+msgstr "Jednorázové skenování"
 
 #: multiscandialog.cpp:127
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Perform a single scan from the selected source"
-msgstr ""
+msgstr "Provést jedno skenování z vybraného zdroje"
 
 #: multiscandialog.cpp:133
 #, kde-format
 msgid "Multiple scan"
-msgstr ""
+msgstr "Vícenásobné skenování"
 
 #: multiscandialog.cpp:134
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Perform multiple scans from the selected source"
-msgstr ""
+msgstr "Provést několik skenování z vybraného zdroje"
 
 #: multiscandialog.cpp:144
 #, kde-format
 msgid "Scan until ADF is empty"
-msgstr ""
+msgstr "Skenovat, dokud nebude ADF prázdný"
 
 #: multiscandialog.cpp:145
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep scanning until the automatic document feeder is empty"
 msgstr ""
+"Pokračovat ve skenování, dokud nebude automatický podavač dokumentů prázdný"
 
 #: multiscandialog.cpp:151
 #, kde-format
 msgid "Wait until ready for next scan"
-msgstr ""
+msgstr "Počkat, až bude systém připraven na další skenování"
 
 #: multiscandialog.cpp:152
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Wait for confirmation between scans"
-msgstr ""
+msgstr "Mezi jednotlivými skeny počkat na potvrzení"
 
 #: multiscandialog.cpp:158
 #, kde-format
 msgid "Scan after waiting for"
-msgstr ""
+msgstr "Skenovat po uplynutí čekací doby"
 
 #: multiscandialog.cpp:159
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delay for a time between scans"
-msgstr ""
+msgstr "Časová prodleva mezi jednotlivými skeny"
 
 #: multiscandialog.cpp:165
 #, kde-format
 msgctxt "Time unit"
 msgid " second"
 msgid_plural " seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] " sekunda"
+msgstr[1] " sekundy"
+msgstr[2] " sekund"
 
 #: multiscandialog.cpp:166
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the delay time between scans"
-msgstr ""
+msgstr "Nastavit dobu prodlevy mezi jednotlivými skeny"
 
 #: multiscandialog.cpp:171
 #, kde-format
 msgid "Wait or delay before the first scan"
-msgstr ""
+msgstr "Počkat nebo odložit první skenování"
 
 #: multiscandialog.cpp:172
 #, kde-format
@@ -664,6 +723,8 @@ msgctxt "@info:tooltip"
 msgid ""
 "Wait for confirmation or delay for the set time before the first scan starts"
 msgstr ""
+"Počkat na potvrzení nebo odložit na nastavenou dobu, než se spustí první "
+"skenování"
 
 #: multiscandialog.cpp:182
 #, kde-format
@@ -673,7 +734,7 @@ msgstr "Cíl"
 #: multiscandialog.cpp:188
 #, kde-format
 msgid "Process multiple scans as a batch"
-msgstr ""
+msgstr "Zpracovat více skenů jako dávku"
 
 #: multiscandialog.cpp:190
 #, kde-format
@@ -686,11 +747,17 @@ msgid ""
 "to the same email message.  With this option off, they will each be attached "
 "to a separate message."
 msgstr ""
+"Zapněte tuto možnost, chcete-li zpracovat více skenů najednou v dávce, nebo "
+"ji vypněte, chcete-li je zpracovat jednotlivě.<br/><br/>Účinek této možnosti "
+"závisí na vybraném cíli a jeho vlastním nastavení. Například při sdílení "
+"více skenů e-mailem se při zapnuté možnosti všechny skeny připojí k jedné e-"
+"mailové zprávě.  Je-li tato možnost vypnutá, každý sken bude připojen k "
+"samostatné zprávě."
 
 #: multiscandialog.cpp:201
 #, kde-format
 msgid "Automatically generate file names"
-msgstr ""
+msgstr "Automatické generování názvů souborů"
 
 #: multiscandialog.cpp:203
 #, kde-format
@@ -706,6 +773,16 @@ msgid ""
 "with the same number of digits as entered.  Any existing numbered file will "
 "be skipped and not overwritten."
 msgstr ""
+"Zapněte tuto možnost, aby se název souboru generoval automaticky, pokud je "
+"to možné, nebo ji vypněte, aby se vždy zobrazila výzva k zadání názvu.<br/"
+"><br/>Účinek této možnosti závisí na vybraném cílovém umístění a jeho "
+"vlastním nastavení. Například při ukládání do galerie skenů nebo do jiného "
+"umístění bude u prvního souboru ze série skenů vyžádán název souboru. Od té "
+"chvíle se název souboru bude automaticky zvyšovat o jednotku, aby se "
+"vygeneroval název dalšího souboru.<br/><br/>Číselná přípona nebo znaky '#' v "
+"názvu prvního souboru se budou automaticky zvyšovat o stejný počet číslic, "
+"jaký byl zadán.  Jakékoli již existující očíslované soubory budou přeskočeny "
+"a nebudou přepsány."
 
 #: multiscandialog.cpp:222
 #, kde-format
@@ -721,7 +798,7 @@ msgstr "Liché stránky:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the rotation for odd scan pages. The first page is page 1."
-msgstr ""
+msgstr "Vyberte orientaci pro liché stránky skenu. První stránka je stránka 1."
 
 #: multiscandialog.cpp:237
 #, kde-format
@@ -732,7 +809,7 @@ msgstr "Sudé stránky:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the rotation for even scan pages."
-msgstr ""
+msgstr "Vyberte orientaci pro sudé stránky skenu."
 
 #: previewer.cpp:242
 #, no-c-format, kde-format
@@ -754,12 +831,16 @@ msgid ""
 "\n"
 "Please select whether the background of the preview image is black or white."
 msgstr ""
+"Automatická detekce obrázků v náhledu závisí na barvě pozadí náhledového "
+"obrázku (výsledek skenování bez vloženého dokumentu).\n"
+"\n"
+"Zvolte prosím, zda je pozadí náhledového obrázku černé nebo bílé."
 
 #: previewer.cpp:336
 #, kde-format
 msgctxt "@title:window"
 msgid "Autodetection Background"
-msgstr ""
+msgstr "Automatická detekce pozadí"
 
 #: previewer.cpp:337
 #, kde-format
@@ -776,17 +857,17 @@ msgstr "Černá"
 #: scandevices.cpp:204
 #, kde-format
 msgid "Unknown device '%1'"
-msgstr ""
+msgstr "Neznámé zařízení '%1'"
 
 #: scanglobal.cpp:152
 #, kde-format
 msgid "SANE - Scanner Access Now Easy"
-msgstr ""
+msgstr "SANE - Scanner Access Now Easy"
 
 #: scanglobal.cpp:153
 #, kde-format
 msgid "Scanner access and driver library"
-msgstr ""
+msgstr "Přístup ke skeneru a knihovna ovladačů"
 
 #: scanglobal.cpp:160
 #, kde-format
@@ -811,12 +892,12 @@ msgstr "Knihovna pro nastavení velikosti papíru"
 #: scanimage.cpp:76
 #, kde-format
 msgid "Loading non-local images is not yet implemented"
-msgstr ""
+msgstr "Načítání obrázků z jiných serverů zatím není implementováno"
 
 #: scanimage.cpp:128
 #, kde-format
 msgid "Image loading failed"
-msgstr ""
+msgstr "Načítání obrázku selhalo"
 
 #: scanimage.cpp:162
 #, kde-format
@@ -850,6 +931,8 @@ msgctxt "@info"
 msgid ""
 "Multiple scans are enabled.<nl/><link url=\"1\">Do not show again</link>"
 msgstr ""
+"Je povoleno provádět vícenásobné skenování.<nl/><link url=\"1\">Znovu již "
+"nezobrazovat</link>"
 
 #: scanparams.cpp:175
 #, kde-format
@@ -859,17 +942,17 @@ msgstr "Ná&hled"
 #: scanparams.cpp:176
 #, kde-format
 msgid "Start a preview scan and show the preview image"
-msgstr ""
+msgstr "Spustit náhledové skenování a zobrazit náhledový obrázek"
 
 #: scanparams.cpp:181
 #, kde-format
 msgid "Star&t Scan"
-msgstr ""
+msgstr "Spusti&t skenování"
 
 #: scanparams.cpp:182
 #, kde-format
 msgid "Start a scan and save the scanned image"
-msgstr ""
+msgstr "Spustit skenování a uložit naskenovaný obrázek"
 
 #: scanparams.cpp:209
 #, kde-format
@@ -899,7 +982,7 @@ msgstr "Pokročilé"
 #: scanparams.cpp:284
 #, kde-format
 msgid "SANE Debug (from PNM image)"
-msgstr ""
+msgstr "Ladění SANE (z obrazu PNM)"
 
 #: scanparams.cpp:285
 #, kde-kuit-format
@@ -909,11 +992,14 @@ msgid ""
 "processing etc.), but reading from the specified image file. See <link url="
 "\"man:sane-pnm(5)\">sane-pnm(5)</link> for more information."
 msgstr ""
+"Funguje stejně jako skutečný skener (včetně skenovací oblasti, zpracování "
+"obrazu atd.), avšak čte z určeného obrazového souboru. Další informace "
+"najdete v <link url=\"man:sane-pnm(5)\">sane-pnm(5)</link>."
 
 #: scanparams.cpp:287
 #, kde-format
 msgid "Virtual Scanner (any image format)"
-msgstr ""
+msgstr "Virtuální skener (jakýkoli formát obrázku)"
 
 #: scanparams.cpp:288
 #, kde-kuit-format
@@ -922,32 +1008,34 @@ msgid ""
 "Do not perform any scanning or processing, but simply read the specified "
 "image file. This is for testing the image saving, etc."
 msgstr ""
+"Neprovádět žádné skenování ani zpracování, ale pouze načíst zadaný obrazový "
+"soubor. Slouží to k otestování ukládání obrázků atd."
 
 #: scanparams.cpp:301
 #, kde-format
 msgid "Reading mode:"
-msgstr ""
+msgstr "Režim čtení:"
 
 #: scanparams.cpp:395
 #, kde-format
 msgid "ADF && Multiple Scan Options..."
-msgstr ""
+msgstr "ADF a různé možnosti skenování..."
 
 #: scanparams.cpp:397
 #, kde-format
 msgctxt "@info:tootip"
 msgid "Set ADF, rotation and destination options for scanning multiple pages"
-msgstr ""
+msgstr "Nastavit ADF, orientaci a možnosti výstupu pro skenování více stránek"
 
 #: scanparams.cpp:421
 #, kde-format
 msgid "Default (from scan settings)"
-msgstr ""
+msgstr "Výchozí (z nastavení skenování)"
 
 #: scanparams.cpp:422
 #, kde-format
 msgid "Black/white bitmap"
-msgstr ""
+msgstr "Černobílá bitmapa"
 
 #: scanparams.cpp:423
 #, kde-format
@@ -957,22 +1045,22 @@ msgstr "Odstíny šedé"
 #: scanparams.cpp:424
 #, kde-format
 msgid "Low colour"
-msgstr ""
+msgstr "Nízká barevnost"
 
 #: scanparams.cpp:425
 #, kde-format
 msgid "High colour"
-msgstr ""
+msgstr "Vysoká barevnost"
 
 #: scanparams.cpp:435
 #, kde-format
 msgid "Force image format:"
-msgstr ""
+msgstr "Vynutit formát obrázku:"
 
 #: scanparams.cpp:488
 #, kde-format
 msgid "Edit Gamma Table..."
-msgstr ""
+msgstr "Upravit tabulku gama..."
 
 #: scanparams.cpp:579
 #, kde-kuit-format
@@ -981,6 +1069,8 @@ msgid ""
 "<title>No scanner selected</title><nl/><nl/>Select a scanner device to "
 "perform scanning."
 msgstr ""
+"<title>Není vybrán žádný skener</title><nl/><nl/>Vyberte skener, na kterém "
+"chcete skenovat."
 
 #: scanparams.cpp:599
 #, kde-kuit-format
@@ -995,21 +1085,30 @@ msgid ""
 "page (<link url=\"http://www.sane-project.org\">www.sane-project.org</link>) "
 "for more information on SANE installation and setup."
 msgstr ""
+"<title>Nebyl nalezen žádný skener nebo není možné k němu získat přístup</"
+"title><nl/><nl/>Při pokusu o přístup ke skeneru pomocí knihovny SANE "
+"(Scanner Access Now Easy) došlo k problému.  Může se jednat o problém s "
+"instalací knihovny SANE nebo o nesprávné nastavení pro podporu vašeho "
+"skeneru.<nl/><nl/>Zkontrolujte, zda je SANE ve vašem systému správně "
+"nainstalována a nastavena a zda jsou správně název skeneru a jeho nastavení."
+"<nl/><nl/>Další informace o instalaci a nastavení SANE najdete na domovské "
+"stránce projektu SANE (<link url=\"http://www.sane-project.org\">www.sane-"
+"project.org</link>)."
 
 #: scanparams.cpp:698
 #, kde-format
 msgid "1-bit depth scan cannot be done in color"
-msgstr ""
+msgstr "Skenování s 1bitovou barevnou hloubkou nelze provést v barevném režimu"
 
 #: scanparams.cpp:701
 #, kde-format
 msgid "16-bit depth scans are not supported"
-msgstr ""
+msgstr "Skenování s 16bitovou barevnou hloubkou není podporováno"
 
 #: scanparams.cpp:711
 #, kde-format
 msgid "A file must be entered for testing or virtual scanning"
-msgstr ""
+msgstr "Pro testování nebo virtuální skenování je nutné zadat soubor"
 
 #: scanparams.cpp:717
 #, kde-kuit-format
@@ -1018,6 +1117,8 @@ msgid ""
 "The testing or virtual file <filename>%1</filename><nl/>was not found or is "
 "not readable."
 msgstr ""
+"Testovací nebo virtuální soubor <filename>%1</filename><nl/>nebyl nalezen "
+"nebo není čitelný."
 
 #: scanparams.cpp:728
 #, kde-kuit-format
@@ -1026,21 +1127,23 @@ msgid ""
 "SANE Debug can only read PNM files.<nl/>The specified file is type <icode>"
 "%1</icode>."
 msgstr ""
+"Ladění SANE umí číst pouze soubory PNM.<nl/>Zadaný soubor je typu <icode>%1</"
+"icode>."
 
 #: scanparams.cpp:743
 #, kde-kuit-format
 msgid "Scan in progress"
-msgstr ""
+msgstr "Probíhá skenování"
 
 #: scanparams.cpp:744
 #, kde-kuit-format
 msgid "Scan in progress<nl/><nl/>%1"
-msgstr ""
+msgstr "Probíhá skenování<nl/><nl/>%1"
 
 #: scanparams.cpp:764
 #, kde-format
 msgid "Cannot preview in Virtual Scanner mode"
-msgstr ""
+msgstr "V režimu virtuálního skeneru nelze zobrazit náhled"
 
 #: scanparams.cpp:775
 #, kde-format
@@ -1049,11 +1152,14 @@ msgid ""
 "take the first sheet from the feeder.<br/><br/>Are you sure you want to "
 "preview?"
 msgstr ""
+"Jako zdroj skenování je nastaven automatický podavač dokumentů.<br/>Při "
+"náhledu může být načten první list z podavače.<br/><br/>Opravdu chcete "
+"zobrazit náhled?"
 
 #: scanparams.cpp:779
 #, kde-format
 msgid "ADF Selected"
-msgstr ""
+msgstr "ADF vybrán"
 
 #: scanparams.cpp:780
 #, kde-format
@@ -1074,6 +1180,9 @@ msgid ""
 ">Note that this does not mean a query over the entire network, but only "
 "those hosts configured for SANE.</div>"
 msgstr ""
+"<div>Zaškrtněte tuto možnost, pokud chcete provést síťový dotaz na dostupné "
+"skenery.<br/><br/>Upozorňujeme, že to neznamená dotaz na celou síť, ale "
+"pouze na ty hostitele, které jsou nastaveny pro SANE.</div>"
 
 #. i18n: ectx: label, entry (StartupUseProxy), group (Startup)
 #: scansettings.kcfg:26
@@ -1089,18 +1198,24 @@ msgid ""
 "access network scanners.<br/><br/>Note that some SANE backends (for example "
 "'escl') may not work properly through a proxy.</div>"
 msgstr ""
+"<div>Tuto možnost zaškrtněte, pokud chcete pro přístup k síťovým skenerům "
+"použít standardní systémová nastavení proxy.<br/><br/>Upozorňujeme, že "
+"některé podpůrné vrstvy SANE (například 'escl') nemusí přes proxy fungovat "
+"správně.</div>"
 
 #. i18n: ectx: label, entry (StartupSkipAsk), group (Startup)
 #: scansettings.kcfg:36
 #, kde-format
 msgid "Show the scanner selection dialog"
-msgstr ""
+msgstr "Zobrazit dialogové okno pro výběr skeneru"
 
 #. i18n: ectx: tooltip, entry (StartupSkipAsk), group (Startup)
 #: scansettings.kcfg:37
 #, kde-format
 msgid "<div>Check this to show the scanner selection dialog on startup.</div>"
 msgstr ""
+"<div>Zaškrtněte tuto položku, aby se při spuštění zobrazilo dialogové okno "
+"pro výběr skeneru.</div>"
 
 #. i18n: ectx: label, entry (PreviewAutoselThreshold), group (Options SCANNERNAME)
 #: scansettings.kcfg:73
@@ -1116,12 +1231,15 @@ msgid ""
 "background) or darker (on a white background) than this are considered to be "
 "part of the image.</div>"
 msgstr ""
+"<div>Prahová hodnota pro automatickou detekci. Všechny pixely, které jsou "
+"světlejší (na černém pozadí) nebo tmavší (na bílém pozadí) než tato hodnota, "
+"se považují za součást obrázku.</div>"
 
 #. i18n: ectx: label, entry (PreviewAutoselDustsize), group (Options SCANNERNAME)
 #: scansettings.kcfg:81
 #, kde-format
 msgid "Dust size (pixels):"
-msgstr ""
+msgstr "Velikost prachu (pixely):"
 
 #. i18n: ectx: tooltip, entry (PreviewAutoselDustsize), group (Options SCANNERNAME)
 #: scansettings.kcfg:82
@@ -1130,12 +1248,14 @@ msgid ""
 "<div>Set the dust size; dark or light areas smaller than this will be "
 "ignored</div>"
 msgstr ""
+"<div>Nastavte velikost prachu; tmavé nebo světlé oblasti menší než tato "
+"hodnota budou ignorovány</div>"
 
 #. i18n: ectx: label, entry (PreviewAutoselMargin), group (Options SCANNERNAME)
 #: scansettings.kcfg:89
 #, kde-format
 msgid "Add/subtract margin (mm):"
-msgstr ""
+msgstr "Přidání/odečtení okraje (mm):"
 
 #. i18n: ectx: tooltip, entry (PreviewAutoselMargin), group (Options SCANNERNAME)
 #: scansettings.kcfg:90
@@ -1143,12 +1263,14 @@ msgstr ""
 msgid ""
 "<div>Set a margin to be added to or subtracted from the detected area</div>"
 msgstr ""
+"<div>Nastavte okraj, který se má k detekované oblasti přičíst nebo od ní "
+"odečíst</div>"
 
 #. i18n: ectx: label, entry (PreviewAutoselBackground), group (Options SCANNERNAME)
 #: scansettings.kcfg:97
 #, kde-format
 msgid "Scanner background:"
-msgstr ""
+msgstr "Pozadí skeneru:"
 
 #. i18n: ectx: tooltip, entry (PreviewAutoselBackground), group (Options SCANNERNAME)
 #: scansettings.kcfg:98
@@ -1157,11 +1279,13 @@ msgid ""
 "<div>Select whether a scan of the empty scanner glass results in a black or "
 "a white image</div>"
 msgstr ""
+"<div>Zvolte, zda má skenování prázdného skla skeneru za výsledek černý nebo "
+"bílý obrázek</div>"
 
 #: scansizeselector.cpp:57
 #, kde-format
 msgid "Set the size of the scanned area"
-msgstr ""
+msgstr "Nastavte velikost skenované oblasti"
 
 #: scansizeselector.cpp:62
 #, kde-format
@@ -1171,7 +1295,7 @@ msgstr "Plná velikost"
 #: scansizeselector.cpp:63
 #, kde-format
 msgid "(No selection)"
-msgstr ""
+msgstr "(Žádný výběr)"
 
 #: scansizeselector.cpp:75
 #, kde-format
@@ -1186,7 +1310,7 @@ msgstr "Na šířku"
 #: scansizeselector.cpp:91
 #, kde-format
 msgid "Set the orientation for a preset size of the scanned area"
-msgstr ""
+msgstr "Nastavte orientaci pro přednastavenou velikost skenované oblasti"
 
 #: scansizeselector.cpp:197
 #, kde-format
