@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kooka\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:55+0000\n"
-"PO-Revision-Date: 2026-11-29 00:50+0100\n"
+"PO-Revision-Date: 2026-11-30 00:59+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -116,17 +116,17 @@ msgstr "Nastavení stránky..."
 #, kde-format
 msgctxt "@info:tootip"
 msgid "Set page size and layout"
-msgstr ""
+msgstr "Nastavení velikosti stránky a rozvržení"
 
 #: ../plugins/destination/multipage/destinationmultipage.cpp:242
 #, kde-kuit-format
 msgid "Saving page %1 to <filename>%2</filename>"
-msgstr ""
+msgstr "Ukládání stránky %1 do <filename>%2</filename>"
 
 #: ../plugins/destination/multipage/multipageoptionsdialog.cpp:62
 #, kde-format
 msgid "PDF Page Setup"
-msgstr ""
+msgstr "Nastavení stránky PDF"
 
 #: ../plugins/destination/multipage/multipageoptionsdialog.cpp:97
 #, kde-format
@@ -177,11 +177,15 @@ msgid ""
 "is part of the <application>libtiff</application> package,<nl/>but it may "
 "need to be installed separately."
 msgstr ""
+"Nelze najít příkaz <command section=\"1\">tiffcp</command>,<nl/>ujistěte se, "
+"že je k dispozici v <envvar>PATH</envvar>.<nl/><nl/>Tento příkaz je součástí "
+"balíčku <application>libtiff</application>,<nl/>ale může být nutné jej "
+"nainstalovat samostatně."
 
 #: ../plugins/destination/multipage/multipagetiffwriter.cpp:95
 #, kde-format
 msgid "Cannot find TIFF command"
-msgstr ""
+msgstr "Nelze najít příkaz TIFF"
 
 #: ../plugins/destination/multipage/multipagetiffwriter.cpp:126
 #, kde-kuit-format
@@ -189,6 +193,8 @@ msgctxt "@info"
 msgid ""
 "Cannot save page to file <filename>%1</filename><nl/><message>%2</message>"
 msgstr ""
+"Nelze uložit stránku do souboru <filename>%1</filename><nl/><message>%2</"
+"message>"
 
 #: ../plugins/destination/multipage/multipagetiffwriter.cpp:146
 #, kde-kuit-format
@@ -197,26 +203,28 @@ msgid ""
 "Cannot append page to file <filename>%1</filename>, status %2<nl/>(see "
 "standard error for any message)"
 msgstr ""
+"Nelze připojit stránku k souboru <filename>%1</filename>, stav %2<nl/"
+">(případné hlášky najdete ve standardním výstupu chyb)"
 
 #: ../plugins/destination/multipage/multipagetiffwriter.cpp:148
 #, kde-format
 msgid "Cannot Append Page"
-msgstr ""
+msgstr "Nelze připojit stránku"
 
 #: ../plugins/destination/null/destinationnull.cpp:65
 #, kde-format
 msgid "Discarding image"
-msgstr ""
+msgstr "Odstraňování obrázku"
 
 #: ../plugins/destination/print/destinationprint.cpp:110
 #, kde-format
 msgid "Print immediately with same settings"
-msgstr ""
+msgstr "Okamžitě vytisknout se stejným nastavením"
 
 #: ../plugins/destination/print/destinationprint.cpp:120
 #, kde-format
 msgid "Printing image"
-msgstr ""
+msgstr "Tisk obrázku"
 
 #: ../plugins/destination/save/destinationsave.cpp:207
 #, kde-kuit-format
@@ -227,30 +235,35 @@ msgid ""
 "sequence<nl/>of '<icode>#</icode>' characters as a placeholder, or end with "
 "a sequence<nl/>of numeric digits before the file extension.</para>"
 msgstr ""
+"<para>K automatickému generování názvů souborů je zapotřebí název šablony.</"
+"para><para>Název souboru <filename>%1</filename> by měl buď obsahovat "
+"posloupnost<nl/>znaků '<icode>#</icode>' jako zástupný symbol, nebo končit "
+"posloupností<nl/>číselných znaků před příponou souboru.</para>"
 
 #: ../plugins/destination/save/destinationsave.cpp:211
 #, kde-format
 msgid "Cannot Auto Generate"
-msgstr ""
+msgstr "Nelze automaticky vygenerovat"
 
 #: ../plugins/destination/save/destinationsave.cpp:253
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot access remote location <filename>%1</filename>"
-msgstr ""
+msgstr "Nelze získat přístup ke vzdálenému umístění <filename>%1</filename>"
 
 #: ../plugins/destination/save/destinationsave.cpp:255
 #: ../plugins/destination/save/destinationsave.cpp:390
 #: ../plugins/destination/save/destinationsave.cpp:525
 #, kde-format
 msgid "Cannot Save Image"
-msgstr ""
+msgstr "Obrázek nelze uložit"
 
 #: ../plugins/destination/save/destinationsave.cpp:388
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot save image to <filename>%1</filename><nl/><message>%2</message>"
 msgstr ""
+"Nelze uložit obrázek do <filename>%1</filename><nl/><message>%2</message>"
 
 #: ../plugins/destination/save/destinationsave.cpp:424
 #, kde-format
@@ -265,7 +278,7 @@ msgstr "Ukládání do <filename>%1</filename>"
 #: ../plugins/destination/save/destinationsave.cpp:444 formatdialog.cpp:280
 #, kde-format
 msgid "Save Scan"
-msgstr ""
+msgstr "Uložit sken"
 
 #: ../plugins/destination/save/destinationsave.cpp:516
 #, kde-kuit-format
@@ -274,6 +287,8 @@ msgid ""
 "Cannot save to <filename>%2</filename><nl/>Could not find an image format "
 "for the file name <filename>%1</filename>."
 msgstr ""
+"Nelze uložit do <filename>%2</filename><nl/>Nepodařilo se najít formát "
+"obrázku pro soubor s názvem <filename>%1</filename>."
 
 #: ../plugins/destination/save/destinationsave.cpp:521
 #, kde-kuit-format
@@ -282,6 +297,8 @@ msgid ""
 "Cannot save to <filename>%2</filename><nl/>The image format <resource>%1</"
 "resource> is not supported."
 msgstr ""
+"Nelze uložit do <filename>%2</filename><nl/>Formát obrázku <resource>%1</"
+"resource> není podporován."
 
 #: ../plugins/destination/share/destinationshare.cpp:105
 #, kde-format
@@ -298,14 +315,14 @@ msgstr "<application>%1</application>"
 msgctxt "@info"
 msgid "The scan was shared to<nl/><link>%2</link>"
 msgid_plural "The scans were shared to<nl/><link>%2</link>"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Sken byl sdílen na <nl/><link>%2</link>"
+msgstr[1] "Skeny byly sdíleny na <nl/><link>%2</link>"
+msgstr[2] "Skeny byly sdíleny na <nl/><link>%2</link>"
 
 #: ../plugins/destination/share/destinationshare.cpp:272
 #, kde-format
 msgid "Scan Shared"
-msgstr ""
+msgstr "Sdílený sken"
 
 #: ../plugins/destination/share/destinationshare.cpp:282
 #, kde-kuit-format
@@ -313,9 +330,10 @@ msgctxt "@info"
 msgid "Cannot share the scanned image<nl/><nl/><message>%2</message>"
 msgid_plural ""
 "Cannot share the %1 scanned images<nl/><nl/><message>%2</message>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nelze sdílet naskenovaný obrázek<nl/><nl/><message>%2</message>"
+msgstr[1] "Nelze sdílet %1 naskenované obrázky<nl/><nl/><message>%2</message>"
 msgstr[2] ""
+"Nelze sdílet %1 naskenovaných obrázků<nl/><nl/><message>%2</message>"
 
 #: ../plugins/ocr/abstractocrdialogue.cpp:101 kookapref.cpp:61
 #, kde-format
@@ -440,6 +458,9 @@ msgid ""
 "Custom spell settings above do not affect this spelling check, use the "
 "language setting in the dialog to change the dictionary language."
 msgstr ""
+"Výše uvedené vlastní nastavení pravopisu nemá na tuto kontrolu pravopisu "
+"žádný vliv; ke změně jazyka slovníku použijte nastavení jazyka v dialogovém "
+"okně."
 
 #: ../plugins/ocr/abstractocrdialogue.cpp:332
 #, kde-format
@@ -499,7 +520,7 @@ msgstr "OCR nemohl být spuštěn."
 #: ../plugins/ocr/abstractocrengine.cpp:119
 #, kde-format
 msgid "Check the OCR engine selection and settings."
-msgstr ""
+msgstr "Zkontrolujte výběr jádra OCR a jeho nastavení."
 
 #: ../plugins/ocr/abstractocrengine.cpp:121
 #, kde-format
@@ -521,6 +542,7 @@ msgstr "Proces OCR byl zastaven"
 msgctxt "@info"
 msgid "The following OCR temporary files are retained for debugging:<nl/><nl/>"
 msgstr ""
+"Pro účely ladění se uchovávají následující dočasné soubory OCR:<nl/><nl/>"
 
 #: ../plugins/ocr/abstractocrengine.cpp:255
 #, kde-kuit-format
@@ -552,6 +574,7 @@ msgid ""
 "The executable <command>%1</command> could not be found on <envar>PATH</"
 "envar>."
 msgstr ""
+"Spustitelný soubor <command>%1</command> nebyl nalezen v <envar>PATH</envar>."
 
 #: ../plugins/ocr/abstractocrengine.cpp:510
 #, kde-kuit-format
@@ -586,6 +609,8 @@ msgid ""
 "More information may be available in its <link url=\"%1\">standard error</"
 "link> log file."
 msgstr ""
+"Další informace mohou být k dispozici v souboru záznamu <link url="
+"\"%1\">standardní chyby</link>."
 
 #: ../plugins/ocr/abstractocrengine.cpp:595
 #, kde-format
@@ -674,6 +699,10 @@ msgid ""
 "\n"
 "Change the OCR engine in the preferences dialog."
 msgstr ""
+"Soubory klasifikátoru pro KADMOS nebyly nalezeny.\n"
+"OCR pomocí KADMOS nebude možné.\n"
+"\n"
+"Změňte OCR modul v dialogovém okně nastavení."
 
 #: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:202
 #: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:283
@@ -745,11 +774,16 @@ msgid ""
 "www.rerecognition.com\">www.rerecognition.com</link> for more information on "
 "Kadmos.</para>"
 msgstr ""
+"<para><emphasis>Kadmos</emphasis> je komerční knihovna pro OCR/ICR vyvinutá "
+"společností reRecognition AG.</para><para>%1</para><para>Další informace o "
+"Kadmosu najdete na <link url=\"http://www.rerecognition.com\">www."
+"rerecognition.com</link>.</para>"
 
 #: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:75
 #, kde-format
 msgid "This version of Kooka is configured to use the Kadmos engine."
 msgstr ""
+"Tato verze programu Kooka je nastavena tak, aby využívala jádro Kadmos."
 
 #: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:77
 #, kde-format
@@ -758,6 +792,8 @@ msgid ""
 "need to be installed, and Kooka needs to be rebuilt with the '--with-kadmos' "
 "option."
 msgstr ""
+"Tato verze programu Kooka není nastavena pro Kadmos. Je třeba nainstalovat "
+"knihovny Kadmos a program Kooka překompilovat s volbou '--with-kadmos'."
 
 #: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:93
 #, kde-format
@@ -878,6 +914,10 @@ msgid ""
 "It is suitable for color, grayscale and line art images.<p>This format is "
 "widely supported but is not recommended, use an open format instead."
 msgstr ""
+"<b>Bitmapový obrázek</b> je v systému MS Windows široce používaný formát "
+"obrázků. Je vhodný pro barevné obrázky, obrázky ve stupních šedi i kresby."
+"<p>Tento formát je široce podporován, ale nedoporučuje se jej používat; "
+"místo něj raději použijte otevřený formát."
 
 #: formatdialog.cpp:88
 #, kde-format
@@ -885,6 +925,8 @@ msgid ""
 "<b>Portable Bitmap</b>, as used by Netpbm, is an uncompressed format for "
 "line art (bitmap) images. Only 1 bit per pixel depth is supported."
 msgstr ""
+"<b>Portable Bitmap</b>, který používá Netpbm, je nekomprimovaný formát pro "
+"vektorové (bitmapové) obrázky. Podporuje pouze hloubku 1 bit na pixel."
 
 #: formatdialog.cpp:97
 #, kde-format
@@ -892,6 +934,8 @@ msgid ""
 "<b>Portable Greymap</b>, as used by Netpbm, is an uncompressed format for "
 "grayscale images. Only 8 bit per pixel depth is supported."
 msgstr ""
+"<b>Portable Greymap</b>, který používá Netpbm, je nekomprimovaný formát pro "
+"obrázky ve stupních šedi. Podporována je pouze hloubka 8 bitů na pixel."
 
 #: formatdialog.cpp:106
 #, kde-format
@@ -899,6 +943,9 @@ msgid ""
 "<b>Portable Pixmap</b>, as used by Netpbm, is an uncompressed format for "
 "full color images. Only 24 bit per pixel RGB is supported."
 msgstr ""
+"<b>Portable Pixmap</b>, který používá Netpbm, je nekomprimovaný formát pro "
+"plnobarevné obrázky. Podporováno je pouze 24 bitů na pixel v barevném "
+"prostoru RGB."
 
 #: formatdialog.cpp:115
 #, kde-format
@@ -908,6 +955,10 @@ msgid ""
 "suitable for color and grayscale images.<p>This format is not recommended, "
 "use an open format instead."
 msgstr ""
+"<b>PCX</b> je bezztrátový komprimovaný formát, který často podporují "
+"aplikace pro práci s obrázky na PC, ačkoli je poměrně starý a jednoduchý.  "
+"Je vhodný pro barevné i černobílé obrázky.<p>Tento formát se nedoporučuje, "
+"místo něj použijte otevřený formát."
 
 #: formatdialog.cpp:126
 #, kde-format
@@ -916,6 +967,9 @@ msgid ""
 "icon bitmaps.<p>Unless required for this purpose, use a general purpose "
 "format instead."
 msgstr ""
+"<b>X Bitmap</b> se v systému X Window často používá k ukládání bitmapových "
+"obrázků kurzorů a ikon.<p>Pokud to není pro tento účel nezbytné, použijte "
+"raději formát pro všeobecné účely."
 
 #: formatdialog.cpp:135
 #, kde-format
@@ -924,6 +978,9 @@ msgid ""
 "other images.<p>Unless required for this purpose, use a general purpose "
 "format instead."
 msgstr ""
+"<b>X Pixmap</b> se v systému X Window často používá pro barevné ikony a "
+"další obrázky.<p>Pokud to není pro tento účel nezbytné, použijte raději "
+"formát pro všeobecné účely."
 
 #: formatdialog.cpp:144
 #, kde-format
@@ -933,6 +990,10 @@ msgid ""
 "grayscale images, indexed or true color.<p>PNG is an open format which is "
 "widely supported."
 msgstr ""
+"<b>Portable Network Graphics</b> je bezztrátový komprimovaný formát navržený "
+"tak, aby byl přenositelný a rozšiřitelný. Je vhodný pro jakýkoli typ "
+"barevných nebo šedotónových obrázků, ať už indexovaných, nebo v plných "
+"barvách.<p>PNG je otevřený formát, který je široce podporován."
 
 #: formatdialog.cpp:155
 #, kde-format
@@ -942,6 +1003,10 @@ msgid ""
 "repeated loading and saving.<p>This is an open format which is widely "
 "supported."
 msgstr ""
+"<b>JPEG</b> je komprimovaný formát vhodný pro obrázky v plných barvách nebo "
+"ve stupních šedi. Jedná se o formát se ztrátou kvality, proto se "
+"nedoporučuje pro archivaci ani pro opakované načítání a ukládání.<p>Jedná se "
+"o otevřený formát, který je široce podporován."
 
 #: formatdialog.cpp:166
 #, kde-format
@@ -950,6 +1015,9 @@ msgid ""
 "option of lossless compression, but so far is not widely supported. It is "
 "suitable for true color or grayscale images."
 msgstr ""
+"<b>Formát JPEG 2000</b> byl koncipován jako vylepšená verze formátu JPEG s "
+"možností bezeztrátové komprese, ale zatím není široce podporován. Je vhodný "
+"pro obrázky v plných barvách nebo ve stupních šedi."
 
 #: formatdialog.cpp:176
 #, kde-format
@@ -958,6 +1026,9 @@ msgid ""
 "description language.  Use this format for importing into other "
 "applications, or to use with (e.g.) TeX."
 msgstr ""
+"<b>Encapsulated PostScript</b> je odvozen od jazyka pro popis stránek "
+"PostScript&trade;. Tento formát použijte pro import do jiných aplikací nebo "
+"pro použití například s TeXem."
 
 #: formatdialog.cpp:186
 #, kde-format
@@ -966,6 +1037,9 @@ msgid ""
 "and is used extensively by animation and video applications.<p>This format "
 "is not recommended, use an open format instead."
 msgstr ""
+"<b>Truevision Targa</b> umožňuje ukládat plnobarevné obrázky s alfa kanálem "
+"a je hojně využíván v animačních a video aplikacích.<p>Tento formát se "
+"nedoporučuje, místo něj použijte otevřený formát."
 
 #: formatdialog.cpp:196
 #, kde-format
@@ -975,6 +1049,11 @@ msgid ""
 "colors and optional transparency.<p>For legal reasons this format is not "
 "recommended, use an open format instead."
 msgstr ""
+"<b>Graphics Interchange Format</b> je populární formát, který je však "
+"zatížen patentovými omezeními a často se používá pro webovou grafiku. "
+"Využívá bezeztrátovou kompresi s podporou až 256 barev a volitelnou "
+"průhledností.<p>Z právních důvodů se tento formát nedoporučuje; místo něj "
+"použijte otevřený formát."
 
 #: formatdialog.cpp:207
 #, kde-format
@@ -985,6 +1064,12 @@ msgid ""
 "variations, there may sometimes be compatibility problems. Unless required "
 "for use with other applications, use an open format instead."
 msgstr ""
+"<b>Tagged Image File Format</b> je univerzální a rozšiřitelný formát "
+"souborů, který je široce podporován aplikacemi pro práci s obrázky a "
+"publikování. Podporuje obrázky v indexovaných barvách i v plných barvách s "
+"alfa průhledností.<p>Vzhledem k tomu, že existuje mnoho variant, mohou se "
+"někdy vyskytnout problémy s kompatibilitou. Pokud to není nezbytné pro "
+"použití s jinými aplikacemi, použijte raději otevřený formát."
 
 #: formatdialog.cpp:219
 #, kde-format
@@ -994,6 +1079,11 @@ msgid ""
 "types of images.<p>Images produced by a scanner will not be animated, so "
 "unless specifically required for use with other applications use PNG instead."
 msgstr ""
+"<b>Multiple-image Network Graphics</b> vychází ze standardu PNG a je určen "
+"pro animované obrázky. Jedná se o otevřený formát vhodný pro všechny typy "
+"obrázků.<p>Obrázky naskenované skenerem nebudou animované, proto pokud to "
+"není výslovně vyžadováno pro použití v jiných aplikacích, použijte místo "
+"toho formát PNG."
 
 #: formatdialog.cpp:231
 #, kde-format
@@ -1002,6 +1092,10 @@ msgid ""
 "bit true color images with optional lossless compression.<p>Unless "
 "specifically required, use an open format instead."
 msgstr ""
+"Toto je nativní formát obrazových souborů <b>Silicon Graphics</b>, který "
+"podporuje 24bitové obrázky v plných barvách s volitelnou bezeztrátovou "
+"kompresí.<p>Pokud to není výslovně požadováno, použijte místo toho otevřený "
+"formát."
 
 #: formatdialog.cpp:241
 #, kde-format
@@ -1010,6 +1104,10 @@ msgid ""
 "mobile devices.  It supports black and white bitmaps only.<p>Unless "
 "specifically required, use an general purpose format instead."
 msgstr ""
+"<b>Wireless Bitmap</b> je černobílý bitmapový formát optimalizovaný pro "
+"mobilní zařízení podporující WAP.  Podporuje pouze černobílé bitmapy."
+"<p>Pokud to není výslovně požadováno, použijte místo toho formát pro "
+"všeobecné použití."
 
 #: formatdialog.cpp:251
 #, kde-format
@@ -1020,6 +1118,11 @@ msgid ""
 "are supported. Lossy compression is not recommended for archiving or for "
 "repeated loading and saving."
 msgstr ""
+"<b>WebP</b> je koncipován jako otevřený standard pro obrázky v plném "
+"barevném rozsahu s volitelnou průhledností. Je široce podporován moderními "
+"webovými prohlížeči a grafickým softwarem.<p>Podporovány jsou různé metody "
+"komprese, a to jak ztrátové, tak bezeztrátové. Ztrátová komprese se "
+"nedoporučuje pro archivaci ani pro opakované načítání a ukládání."
 
 #: formatdialog.cpp:280
 #, kde-format
@@ -1033,6 +1136,8 @@ msgid ""
 "Select a format to save the scanned image.<nl/>This is a <emphasis strong="
 "\"1\">%1</emphasis>."
 msgstr ""
+"Vyberte formát, ve kterém chcete naskenovaný obrázek uložit.<nl/>Toto je "
+"<emphasis strong=\"1\">%1</emphasis>."
 
 #: formatdialog.cpp:316
 #, kde-format
@@ -1042,7 +1147,7 @@ msgstr "Formát souboru:"
 #: formatdialog.cpp:338
 #, kde-format
 msgid "Image sub-format:"
-msgstr ""
+msgstr "Podformát obrázku:"
 
 #: formatdialog.cpp:384
 #, kde-format
@@ -1057,12 +1162,12 @@ msgstr "Vyberte formát..."
 #: formatdialog.cpp:436
 #, kde-format
 msgid "No format selected."
-msgstr ""
+msgstr "Není vybrán žádný formát."
 
 #: formatdialog.cpp:470
 #, kde-format
 msgid "No information is available for this format."
-msgstr ""
+msgstr "O tomto formátu nejsou k dispozici žádné informace."
 
 #: galleryroot.cpp:100
 #, kde-kuit-format
@@ -1072,11 +1177,14 @@ msgid ""
 "gallery - %3..<nl/><nl/>Your document directory <filename>%2</filename><nl/"
 ">will be used.<nl/><nl/>Check the document directory setting and permissions."
 msgstr ""
+"Nelze vytvořit adresář <filename>%1</filename><nl/>pro galerii Kooka – %3.."
+"<nl/><nl/>Bude použit váš adresář dokumentů <filename>%2</filename><nl/>.<nl/"
+"><nl/>Zkontrolujte nastavení adresáře dokumentů a oprávnění."
 
 #: galleryroot.cpp:111
 #, kde-format
 msgid "Error creating gallery"
-msgstr ""
+msgstr "Chyba při vytváření galerie"
 
 #: galleryroot.cpp:159
 #, kde-kuit-format
@@ -1086,6 +1194,9 @@ msgid ""
 "new location is now <filename>%2</filename>.<nl/><nl/>Do you want to create "
 "a new gallery at the new location?"
 msgstr ""
+"V adresáři <filename>%1</filename>.<nl/> byla nalezena stará galerie Kooka."
+"Jako nové umístění je nyní navrženo <filename>%2</filename>.<nl/><nl/>Chcete "
+"v novém umístění vytvořit novou galerii?"
 
 #: galleryroot.cpp:163
 #, kde-format
@@ -1096,7 +1207,7 @@ msgstr "Vytvořit novou galerii"
 #, kde-format
 msgctxt "@action:button"
 msgid "Create New"
-msgstr "Vytvořit nový"
+msgstr "Vytvořit novou"
 
 #: galleryroot.cpp:165
 #, kde-format
@@ -1113,16 +1224,20 @@ msgid ""
 "gallery <link url=\"file:%2\"><filename>%2</filename></link>,<nl/>then you "
 "may do so by simply copying or moving the files."
 msgstr ""
+"Kooka bude používat novou galerii, <link url=\"file:%1\"><filename>%1</"
+"filename></link>.<nl/><nl/>Pokud chcete přidat obrázky ze své staré galerie "
+"<link url=\"file:%2\"><filename>%2</filename></link>,<nl/>můžete tak učinit "
+"jednoduchým zkopírováním nebo přesunutím souborů."
 
 #: galleryroot.cpp:178
 #, kde-format
 msgid "New Gallery Created"
-msgstr ""
+msgstr "Vytvořena nová galerie"
 
 #: galleryroot.cpp:192
 #, kde-format
 msgid "Old Gallery Exists"
-msgstr ""
+msgstr "Stará galerie existuje"
 
 #: imagetransform.cpp:59
 #, kde-format
@@ -1152,7 +1267,7 @@ msgstr "Zrcadlit obrázek svisle"
 #: imagetransform.cpp:94
 #, kde-format
 msgid "Error updating image %1"
-msgstr ""
+msgstr "Chyba při aktualizaci obrázku %1"
 
 #: imgprintdialog.cpp:82
 #, kde-format
@@ -1168,6 +1283,9 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"Byly zadány neplatné možnosti tisku:\n"
+"\n"
+"%1"
 
 #: imgprintdialog.cpp:106
 #, kde-format
@@ -1191,7 +1309,7 @@ msgstr "Škálování"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Size as on screen"
-msgstr ""
+msgstr "Velikost jako na obrazovce"
 
 #: imgprintdialog.cpp:154
 #, kde-format
@@ -1200,6 +1318,8 @@ msgid ""
 "<div>Print at the same size as seen on screen, determined by the screen "
 "resolution.</div>"
 msgstr ""
+"<div>Tisknout ve stejné velikosti, jaká se zobrazuje na obrazovce, určené "
+"rozlišením obrazovky.</div>"
 
 #: imgprintdialog.cpp:158
 #, kde-format
@@ -1211,13 +1331,13 @@ msgstr "Rozlišení obrazovky:"
 msgctxt "@info:tooltip"
 msgid ""
 "<div>This is the current screen resolution. It cannot be changed here.</div>"
-msgstr ""
+msgstr "<div>Toto je aktuální rozlišení obrazovky. Zde jej nelze změnit.</div>"
 
 #: imgprintdialog.cpp:167
 #, kde-format
 msgctxt "@option:radio"
 msgid "Size as scanned"
-msgstr ""
+msgstr "Velikost podle skenu"
 
 #: imgprintdialog.cpp:168
 #, kde-format
@@ -1227,11 +1347,14 @@ msgid ""
 "saved with the image and used if available; if it is not, it can be entered "
 "here.</div>"
 msgstr ""
+"<div>Tisknout ve velikosti určené rozlišením skenování. Rozlišení se ukládá "
+"spolu s obrázkem a použije se, pokud je k dispozici; pokud není, lze jej "
+"zadat zde.</div>"
 
 #: imgprintdialog.cpp:172
 #, kde-format
 msgid "Scan resolution:"
-msgstr ""
+msgstr "Rozlišení skenu:"
 
 #: imgprintdialog.cpp:177
 #, kde-format
@@ -1246,6 +1369,8 @@ msgid ""
 "<div>This is the scan resolution as saved with the image. It can be changed "
 "if necessary.</div>"
 msgstr ""
+"<div>Toto je rozlišení skenu, jak bylo uloženo spolu s obrázkem. V případě "
+"potřeby jej lze změnit.</div>"
 
 #: imgprintdialog.cpp:185
 #, kde-format
@@ -1259,7 +1384,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "<div>Print scaled to the specified size. The image is centered on the paper."
 "</div>"
-msgstr ""
+msgstr "<div>Tisk v zadaném měřítku. Obrázek je na papíře vycentrován.</div>"
 
 #: imgprintdialog.cpp:190
 #, kde-format
@@ -1277,7 +1402,7 @@ msgstr " mm"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "<div>The width at which the image will be printed.</div>"
-msgstr ""
+msgstr "<div>Šířka, v jaké se obrázek vytiskne.</div>"
 
 #: imgprintdialog.cpp:204
 #, kde-format
@@ -1289,7 +1414,7 @@ msgstr "Výška obrázku:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "<div>The height at which the image will be printed.</div>"
-msgstr ""
+msgstr "<div>Výška, v jaké se obrázek vytiskne.</div>"
 
 #: imgprintdialog.cpp:219
 #, kde-format
@@ -1304,6 +1429,8 @@ msgid ""
 "<div>Print using as much of the available space on the paper as possible. "
 "The aspect ratio can be maintained.</div>"
 msgstr ""
+"<div>Tisknout tak, aby se co nejlépe využil dostupný prostor na papíře. "
+"Poměr stran lze zachovat.</div>"
 
 #: imgprintdialog.cpp:231
 #, kde-format
@@ -1324,12 +1451,14 @@ msgid ""
 "<div>Adjust the height or width to maintain the original aspect ratio of the "
 "printed image.</div>"
 msgstr ""
+"<div>Upravit výšku nebo šířku tak, aby se zachoval původní poměr stran "
+"vytištěného obrázku.</div>"
 
 #: imgprintdialog.cpp:245
 #, kde-format
 msgctxt "@option:check"
 msgid "Low resolution (fast draft print)"
-msgstr ""
+msgstr "Nízké rozlišení (rychlý náhledový tisk)"
 
 #: imgprintdialog.cpp:246
 #, kde-format
@@ -1338,25 +1467,27 @@ msgid ""
 "<div>Print at as low a resolution as possible. This may not work as intended "
 "on all printers.</div>"
 msgstr ""
+"<div>Tisknout v co nejnižším rozlišení. Na některých tiskárnách to nemusí "
+"fungovat tak, jak by mělo.</div>"
 
 #: imgprintdialog.cpp:252
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Cut marks:"
-msgstr ""
+msgstr "Značky pro ořez:"
 
 # žádné parametry funkce v inspektoru funkcí
 #: imgprintdialog.cpp:256
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
-msgstr "Nic"
+msgstr "Žádné"
 
 #: imgprintdialog.cpp:257
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "For multiple pages"
-msgstr ""
+msgstr "Pro více stránek"
 
 #: imgprintdialog.cpp:258
 #, kde-format
@@ -1371,6 +1502,8 @@ msgid ""
 "<div>Select whether cut/join marks are printed. The marks will reduce the "
 "available printable area.</div>"
 msgstr ""
+"<div>Zvolte, zda se mají tisknout značky pro ořez a spojování. Tyto značky "
+"zmenší dostupnou tisknutelnou plochu.</div>"
 
 #: imgprintdialog.cpp:270
 #, kde-format
@@ -1394,19 +1527,19 @@ msgstr "%1 x %2 pix"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Available print area:"
-msgstr ""
+msgstr "Dostupná oblast tisku:"
 
 #: imgprintdialog.cpp:290
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Image print area:"
-msgstr ""
+msgstr "Oblast tisku obrázku:"
 
 #: imgprintdialog.cpp:297
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pages required:"
-msgstr ""
+msgstr "Požadovaný počet stran:"
 
 #: imgprintdialog.cpp:360
 #, kde-format
@@ -1417,7 +1550,7 @@ msgstr "%1 dpi"
 #: imgprintdialog.cpp:377
 #, kde-format
 msgid "The scan resolution must be specified for scaling to it."
-msgstr ""
+msgstr "Pro škálování je nutné zadat rozlišení skenu."
 
 #: imgprintdialog.cpp:382
 #, kde-format
@@ -1425,6 +1558,8 @@ msgid ""
 "A valid size must be specified for custom scaling. One or both of the "
 "specified dimensions is zero."
 msgstr ""
+"Pro vlastní změnu měřítka je nutné zadat platnou velikost. Jeden nebo oba "
+"zadané rozměry jsou nulové."
 
 #: imgprintdialog.cpp:460 imgprintdialog.cpp:464
 #, kde-format
@@ -1448,23 +1583,23 @@ msgstr "%1 (%2 x %3)"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The directory <filename>%2</filename><nl/>could not be accessed.<nl/>%1"
-msgstr ""
+msgstr "K adresáři <filename>%2</filename><nl/>nelze získat přístup.<nl/>%1"
 
 #: imgsaver.cpp:76
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The directory <filename>%2</filename><nl/>could not be created.<nl/>%1"
-msgstr ""
+msgstr "Adresář <filename>%2</filename><nl/>se nepodařilo vytvořit.<nl/>%1"
 
 #: imgsaver.cpp:330
 #, kde-format
 msgid "indexed color image (up to 8 bit depth)"
-msgstr ""
+msgstr "obrázek s indexovanou barevnou paletou (s až 8 bitovou hloubkou)"
 
 #: imgsaver.cpp:334
 #, kde-format
 msgid "gray scale image (up to 8 bit depth)"
-msgstr ""
+msgstr "obrázek ve stupních šedi (s až 8 bitovou hloubkou)"
 
 #: imgsaver.cpp:338
 #, kde-format
@@ -1475,6 +1610,7 @@ msgstr "čárová grafika (bílá a černá, 1 bitová hloubka)"
 #, kde-format
 msgid "high/true color image (more than 8 bit depth)"
 msgstr ""
+"obrázek ve vysokém rozlišení/s plnými barvami (více než 8 bitová hloubka)"
 
 #: imgsaver.cpp:346
 #, kde-format
@@ -1484,7 +1620,7 @@ msgstr "neznámý typ obrazu %1"
 #: imgsaver.cpp:368
 #, kde-format
 msgid "Save OK"
-msgstr ""
+msgstr "Uložit OK"
 
 #: imgsaver.cpp:370
 #, kde-format
@@ -1494,7 +1630,7 @@ msgstr "Přístup odepřen"
 #: imgsaver.cpp:372
 #, kde-format
 msgid "Bad file name"
-msgstr ""
+msgstr "Nesprávný název souboru"
 
 #: imgsaver.cpp:374
 #, kde-format
@@ -1504,17 +1640,17 @@ msgstr "Na zařízení již není volné místo"
 #: imgsaver.cpp:376
 #, kde-format
 msgid "Cannot write image format '%1'"
-msgstr ""
+msgstr "Nelze zapsat formát obrázku '%1'"
 
 #: imgsaver.cpp:378
 #, kde-format
 msgid "Cannot write using protocol '%1'"
-msgstr ""
+msgstr "Nelze zapisovat pomocí protokolu '%1'"
 
 #: imgsaver.cpp:380
 #, kde-format
 msgid "User cancelled saving"
-msgstr ""
+msgstr "Uživatel zrušil uložení"
 
 #: imgsaver.cpp:382
 #, kde-format
@@ -1544,6 +1680,8 @@ msgid ""
 "one be added?<nl/><nl/>This would result in the new file name <filename>%1</"
 "filename>"
 msgstr ""
+"Zadaný název souboru neobsahuje příponu.<nl/>Má být přidána původní přípona?"
+"<nl/><nl/>Výsledkem by byl nový název souboru <filename>%1</filename>"
 
 #: imgsaver.cpp:414
 #, kde-format
@@ -1563,27 +1701,27 @@ msgstr "Nepřidávat"
 #: imgsaver.cpp:441
 #, kde-format
 msgid "Target already exists"
-msgstr ""
+msgstr "Cíl již existuje"
 
 #: imgsaver.cpp:454
 #, kde-format
 msgid "Unable to copy the file"
-msgstr ""
+msgstr "Soubor nelze zkopírovat"
 
 #: imgsaver.cpp:455
 #, kde-format
 msgid "Unable to rename the file"
-msgstr ""
+msgstr "Soubor nelze přejmenovat"
 
 #: imgsaver.cpp:456
 #, kde-format
 msgid "Error copying file"
-msgstr ""
+msgstr "Chyba při kopírování souboru"
 
 #: imgsaver.cpp:457
 #, kde-format
 msgid "Error renaming file"
-msgstr ""
+msgstr "Chyba při přejmenování souboru"
 
 #: imgsaver.cpp:458
 #, kde-kuit-format
@@ -1599,12 +1737,12 @@ msgstr "Skenování pro KDE"
 #: kooka.cpp:142
 #, kde-format
 msgid "Scale to Width"
-msgstr ""
+msgstr "Přizpůsobit šířce"
 
 #: kooka.cpp:153
 #, kde-format
 msgid "Scale to Height"
-msgstr ""
+msgstr "Přizpůsobit výšce"
 
 #: kooka.cpp:162
 #, kde-format
@@ -1619,12 +1757,12 @@ msgstr "Nastavit zvětšení..."
 #: kooka.cpp:174
 #, kde-format
 msgid "Keep Zoom Setting"
-msgstr ""
+msgstr "Zachovat nastavení přiblížení"
 
 #: kooka.cpp:182
 #, kde-format
 msgid "New Image From Selection"
-msgstr ""
+msgstr "Nový obrázek z výběru"
 
 #: kooka.cpp:187
 #, kde-format
@@ -1679,12 +1817,12 @@ msgstr "Smazat obrázek"
 #: kooka.cpp:257 kooka.cpp:540
 #, kde-format
 msgid "Rename Image"
-msgstr ""
+msgstr "Přejmenovat obrázek"
 
 #: kooka.cpp:263 kooka.cpp:538
 #, kde-format
 msgid "Unload Image"
-msgstr ""
+msgstr "Zrušit načtení obrázku"
 
 #: kooka.cpp:270
 #, kde-format
@@ -1694,12 +1832,12 @@ msgstr "Vlastnosti..."
 #: kooka.cpp:279
 #, kde-format
 msgid "Select Scan Device..."
-msgstr ""
+msgstr "Vybrat skenovací zařízení..."
 
 #: kooka.cpp:283 kookaview.cpp:540
 #, kde-format
 msgid "Add Scan Device..."
-msgstr ""
+msgstr "Přidat skenovací zařízení..."
 
 #: kooka.cpp:289
 #, kde-format
@@ -1714,7 +1852,7 @@ msgstr "Spustit skenování"
 #: kooka.cpp:299
 #, kde-format
 msgid "Scan Presets..."
-msgstr ""
+msgstr "Přednastavení skenování..."
 
 #: kooka.cpp:304
 #, kde-format
@@ -1729,12 +1867,12 @@ msgstr "Aplikovat OCR na obrázek..."
 #: kooka.cpp:316
 #, kde-format
 msgid "OCR Selection..."
-msgstr ""
+msgstr "Aplikovat OCR na výběr..."
 
 #: kooka.cpp:320
 #, kde-format
 msgid "OCR File..."
-msgstr ""
+msgstr "Aplikovat OCR na soubor..."
 
 #: kooka.cpp:324
 #, kde-format
@@ -1744,12 +1882,12 @@ msgstr "Uložit výsledný text z OCR..."
 #: kooka.cpp:329
 #, kde-format
 msgid "Spell Check OCR Result..."
-msgstr ""
+msgstr "Výsledek kontroly pravopisu OCR..."
 
 #: kooka.cpp:526
 #, kde-format
 msgid "Unload Folder"
-msgstr ""
+msgstr "Zrušit načtení složky"
 
 #: kooka.cpp:527
 #, kde-format
@@ -1799,17 +1937,17 @@ msgstr "Ukládání obrázků"
 #: kookapref.cpp:59
 #, kde-format
 msgid "Image Saving Options"
-msgstr ""
+msgstr "Možnosti ukládání obrázků"
 
 #: kookapref.cpp:60
 #, kde-format
 msgid "Gallery & Thumbnails"
-msgstr ""
+msgstr "Galerie a náhledy"
 
 #: kookapref.cpp:60
 #, kde-format
 msgid "Image Gallery and Thumbnail View"
-msgstr ""
+msgstr "Galerie obrázků a zobrazení náhledů"
 
 #: kookapref.cpp:61 kookaview.cpp:271
 #, kde-format
@@ -1825,29 +1963,34 @@ msgid ""
 "url=\"a:1\">Select a scanner device</link> to perform scanning, or <link url="
 "\"a:2\">add a device</link> if a scanner is not automatically detected."
 msgstr ""
+"<title>Režim galerie – není vybrán žádný skener</title><nl/><nl/>V tomto "
+"režimu můžete procházet, upravovat a provádět OCR u obrázků, které se již "
+"nacházejí v galerii.<nl/><nl/><link url=\"a:1\">Vyberte skener</link> pro "
+"skenování, nebo <link url=\"a:2\">přidejte zařízení</link>, pokud skener "
+"nebyl automaticky detekován."
 
 #: kookascanparams.cpp:168
 #, kde-format
 msgid "Scan &destination:"
-msgstr ""
+msgstr "Cíl s&kenování:"
 
 #: kookascanparams.cpp:204
 #, kde-kuit-format
 msgctxt "@info"
 msgid "No destination selected"
-msgstr ""
+msgstr "Není vybrán žádný cíl"
 
 #: kookascanparams.cpp:214
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to load plugin '%1'"
-msgstr ""
+msgstr "Nelze načíst modul '%1'"
 
 #. i18n: ectx: label, entry (StartupReadImage), group (Startup)
 #: kookasettings.kcfg:50
 #, kde-format
 msgid "Load the last selected image into the viewer"
-msgstr ""
+msgstr "Načíst naposledy vybraný obrázek do prohlížeče"
 
 #. i18n: ectx: tooltip, entry (StartupReadImage), group (Startup)
 #: kookasettings.kcfg:51
@@ -1857,12 +2000,15 @@ msgid ""
 "viewer on startup.<br/><br/>If your images are large, that might slow down "
 "Kooka's startup.</div>"
 msgstr ""
+"<div>Tuto možnost zaškrtněte, pokud chcete, aby aplikace Kooka při spuštění "
+"načítala do prohlížeče naposledy vybraný obrázek.<br/><br/>Pokud máte velké "
+"obrázky, může to zpomalit spuštění aplikace Kooka.</div>"
 
 #. i18n: ectx: label, entry (SaverAskForFormat), group (Files)
 #: kookasettings.kcfg:65
 #, kde-format
 msgid "Always use the Save Assistant"
-msgstr ""
+msgstr "Vždy používat asistenta pro ukládání"
 
 #. i18n: ectx: tooltip, entry (SaverAskForFormat), group (Files)
 #: kookasettings.kcfg:66
@@ -1871,12 +2017,14 @@ msgid ""
 "<div>Check this if you want to always use the image save assistant, even if "
 "there is a default format for the image type.</div>"
 msgstr ""
+"<div>Tuto možnost zaškrtněte, pokud chcete vždy používat průvodce ukládáním "
+"obrázků, i když je pro daný typ obrázku nastaven výchozí formát.</div>"
 
 #. i18n: ectx: label, entry (SaverAskForFilename), group (Files)
 #: kookasettings.kcfg:71
 #, kde-format
 msgid "Ask for file name when saving"
-msgstr ""
+msgstr "Při ukládání se zeptat na název souboru"
 
 #. i18n: ectx: tooltip, entry (SaverAskForFilename), group (Files)
 #: kookasettings.kcfg:72
@@ -1885,12 +2033,14 @@ msgid ""
 "<div>Check this if you want to always enter a file name when scanning an "
 "image.</div>"
 msgstr ""
+"<div>Tuto možnost zaškrtněte, pokud chcete při skenování obrázku vždy "
+"zadávat název souboru.</div>"
 
 #. i18n: ectx: label, entry (SaverOnlyRecommendedTypes), group (Files)
 #: kookasettings.kcfg:77
 #, kde-format
 msgid "Only show recommended formats for this image type"
-msgstr ""
+msgstr "Zobrazit pouze doporučené formáty pro tento typ obrázku"
 
 #. i18n: ectx: tooltip, entry (SaverOnlyRecommendedTypes), group (Files)
 #: kookasettings.kcfg:78
@@ -1899,12 +2049,15 @@ msgid ""
 "<div>Check this to only show recommended file formats for the scan type. "
 "Uncheck it to show all compatible formats.</div>"
 msgstr ""
+"<div>Tuto možnost zaškrtněte, chcete-li zobrazit pouze doporučené formáty "
+"souborů pro daný typ skenování. Chcete-li zobrazit všechny kompatibilní "
+"formáty, zrušte zaškrtnutí tohoto políčka.</div>"
 
 #. i18n: ectx: label, entry (SaverAlwaysUseFormat), group (Files2)
 #: kookasettings.kcfg:91
 #, kde-format
 msgid "Always use this save format for this image type"
-msgstr ""
+msgstr "Pro tento typ obrázku vždy používat tento formát uložení"
 
 #. i18n: ectx: tooltip, entry (SaverAlwaysUseFormat), group (Files2)
 #: kookasettings.kcfg:92
@@ -1913,12 +2066,14 @@ msgid ""
 "<div>Check this to remember the selected file format for the scanned image "
 "type and not ask for it again.</div>"
 msgstr ""
+"<div>Tuto možnost zaškrtněte, aby se zapamatoval vybraný formát souboru pro "
+"naskenovaný obrázek a systém se na něj již znovu neptal.</div>"
 
 #. i18n: ectx: label, entry (GalleryAllowRename), group (Gallery)
 #: kookasettings.kcfg:125
 #, kde-format
 msgid "Allow click-to-rename"
-msgstr ""
+msgstr "Povolit přejmenování kliknutím"
 
 #. i18n: ectx: tooltip, entry (GalleryAllowRename), group (Gallery)
 #: kookasettings.kcfg:126
@@ -1927,12 +2082,15 @@ msgid ""
 "<div>Check this if you want to be able to rename gallery items by clicking "
 "on them (otherwise, use the \"Rename\" menu option).</div>"
 msgstr ""
+"<div>Tuto možnost zaškrtněte, pokud chcete mít možnost přejmenovat položky v "
+"galerii kliknutím na ně (v opačném případě použijte možnost nabídky "
+"Přejmenovat).</div>"
 
 #. i18n: ectx: label, entry (GalleryLayout), group (Gallery)
 #: kookasettings.kcfg:131
 #, kde-format
 msgid "Show recent folders:"
-msgstr ""
+msgstr "Zobrazit nedávné složky:"
 
 #. i18n: ectx: tooltip, entry (GalleryLayout), group (Gallery)
 #: kookasettings.kcfg:132
@@ -1941,18 +2099,20 @@ msgid ""
 "<div>Select whether and where a list of recently accessed gallery folders "
 "will be shown.</div>"
 msgstr ""
+"<div>Zvolte, zda a kde se bude zobrazovat seznam naposledy otevřených složek "
+"v galerii.</div>"
 
 #. i18n: ectx: label, entry (ThumbnailCustomBackground), group (thumbnailView)
 #: kookasettings.kcfg:152
 #, kde-format
 msgid "Use a custom background image"
-msgstr ""
+msgstr "Použít vlastní obrázek na pozadí"
 
 #. i18n: ectx: tooltip, entry (ThumbnailCustomBackground), group (thumbnailView)
 #: kookasettings.kcfg:153
 #, kde-format
 msgid "<div>Set a custom background image for the thumbnail view.</div>"
-msgstr ""
+msgstr "<div>Nastavit vlastní obrázek pozadí pro zobrazení náhledů.</div>"
 
 #. i18n: ectx: label, entry (ThumbnailBackgroundPath), group (thumbnailView)
 #: kookasettings.kcfg:158
@@ -1965,6 +2125,7 @@ msgstr "Obrázek:"
 #, kde-format
 msgid "<div>The background image to use for the thumbnail view.</div>"
 msgstr ""
+"<div>Obrázek na pozadí, který se má použít při zobrazení náhledů.</div>"
 
 #. i18n: ectx: label, entry (ThumbnailPreviewSize), group (thumbnailView)
 #: kookasettings.kcfg:165
@@ -1976,13 +2137,13 @@ msgstr "Velikost náhledu:"
 #: kookasettings.kcfg:166
 #, kde-format
 msgid "<div>Select the default preview size for the thumbnail view.</div>"
-msgstr ""
+msgstr "<div>Vyberte výchozí velikost pro zobrazení náhledů.</div>"
 
 #. i18n: ectx: label, entry (OcrGocrDustSize), group (gocr)
 #: kookasettings.kcfg:205
 #, kde-format
 msgid "Dust size:"
-msgstr ""
+msgstr "Velikost prachu:"
 
 #. i18n: ectx: tooltip, entry (OcrGocrDustSize), group (gocr)
 #: kookasettings.kcfg:206
@@ -1992,12 +2153,16 @@ msgid ""
 "ignored.  0 means to not detect dust clusters, -1 means to automatically "
 "detect them. The default is 10.</div>"
 msgstr ""
+"<div>Shluky menší než tato velikost budou považovány za šum a budou "
+"ignorovány. Hodnota 0 znamená, že se shluky prachu nebudou detekovat, "
+"hodnota -1 znamená, že se budou detekovat automaticky. Výchozí hodnota je 10."
+"</div>"
 
 #. i18n: ectx: label, entry (OcrGocrGrayLevel), group (gocr)
 #: kookasettings.kcfg:211
 #, kde-format
 msgid "Gray level:"
-msgstr ""
+msgstr "Úroveň šedi:"
 
 #. i18n: ectx: tooltip, entry (OcrGocrGrayLevel), group (gocr)
 #: kookasettings.kcfg:212
@@ -2006,12 +2171,15 @@ msgid ""
 "<div>The threshold value below which gray pixels are considered to be black. "
 "0 means to automatically detect the gray level.  The default is 160.</div>"
 msgstr ""
+"<div>Prahová hodnota, pod kterou jsou šedé pixely považovány za černé. "
+"Hodnota 0 znamená automatickou detekci úrovně šedi. Výchozí hodnota je 160.</"
+"div>"
 
 #. i18n: ectx: label, entry (OcrGocrSpaceWidth), group (gocr)
 #: kookasettings.kcfg:217
 #, kde-format
 msgid "Space width:"
-msgstr ""
+msgstr "Šířka mezery:"
 
 #. i18n: ectx: tooltip, entry (OcrGocrSpaceWidth), group (gocr)
 #: kookasettings.kcfg:218
@@ -2020,6 +2188,8 @@ msgid ""
 "<div>The minimum gap in pixels considered to be word spacing. The default is "
 "0 which means to automatically detect spacing.</div>"
 msgstr ""
+"<div>Minimální mezera v pixelech, která se považuje za mezeru mezi slovy. "
+"Výchozí hodnota je 0, což znamená automatickou detekci mezer.</div>"
 
 #. i18n: ectx: label, entry (OcrGocrCertainty), group (gocr)
 #: kookasettings.kcfg:223
@@ -2034,12 +2204,14 @@ msgid ""
 "<div>The acceptance certainty threshold for recognition, characters with a "
 "lower certainty are considered to be unknown. The default is 95.</div>"
 msgstr ""
+"<div>Prahová hodnota jistoty pro rozpoznání; znaky s nižší jistotou jsou "
+"považovány za neznámé. Výchozí hodnota je 95.</div>"
 
 #. i18n: ectx: label, entry (ocrOcradLayoutDetection), group (ocrad)
 #: kookasettings.kcfg:238
 #, kde-format
 msgid "Layout analysis mode:"
-msgstr ""
+msgstr "Režim analýzy rozvržení:"
 
 #. i18n: ectx: label, entry (ocrOcradCharset), group (ocrad)
 #: kookasettings.kcfg:251
@@ -2087,7 +2259,7 @@ msgstr "Jazyk:"
 #: kookasettings.kcfg:300
 #, kde-format
 msgid "User word list:"
-msgstr ""
+msgstr "Seznam slov uživatele:"
 
 #. i18n: ectx: label, entry (ocrTesseractUserPatterns), group (tesseract)
 #: kookasettings.kcfg:304
@@ -2105,7 +2277,7 @@ msgstr "Režim nástroje:"
 #: kookasettings.kcfg:312
 #, kde-format
 msgid "Segmentation mode:"
-msgstr ""
+msgstr "Režim segmentace:"
 
 #. i18n: ectx: Menu (file)
 #: kookaui.rc:5
@@ -2141,7 +2313,7 @@ msgstr "Panel nástrojů prohlížeče obrázků"
 #: kookaui.rc:84
 #, kde-format
 msgid "Scanning Toolbar"
-msgstr ""
+msgstr "Panel nástrojů pro skenování"
 
 #: kookaview.cpp:195
 #, kde-format
@@ -2156,7 +2328,7 @@ msgstr "Náhled skenu"
 #: kookaview.cpp:254
 #, kde-format
 msgid "OCR results will appear here"
-msgstr ""
+msgstr "Zde se zobrazí výsledky OCR"
 
 #: kookaview.cpp:265
 #, kde-format
@@ -2171,12 +2343,12 @@ msgstr "Galerie"
 #: kookaview.cpp:320
 #, kde-format
 msgid "User specified"
-msgstr ""
+msgstr "Zadáno uživatelem"
 
 #: kookaview.cpp:321
 #, kde-format
 msgid "on command line"
-msgstr ""
+msgstr "na příkazové řádce"
 
 #: kookaview.cpp:455
 #, kde-kuit-format
@@ -2188,11 +2360,16 @@ msgid ""
 "icode><nl/>libkookascan reported error: <message>%2</message><nl/>SANE "
 "reported error: <message>%1</message>"
 msgstr ""
+"Při otevírání skeneru došlo k problému.<nl/><nl/>Zkontrolujte, zda je skener "
+"připojen a zapnutý a zda je pro něj správně nastavena podpora SANE.<nl/><nl/"
+">Pokus o použití skeneru: <icode>%3</icode><nl/>Knihovna libkookascan "
+"nahlásila chybu: <message>%2</message><nl/>SANE nahlásilo chybu: <message>"
+"%1</message>"
 
 #: kookaview.cpp:510
 #, kde-format
 msgid "Add Scan Device"
-msgstr ""
+msgstr "Přidat skenovací zařízení"
 
 #: kookaview.cpp:530
 #, kde-kuit-format
@@ -2205,11 +2382,18 @@ msgid ""
 "to use. Use the <interface>Add Scan Device</interface> option to enter the "
 "backend name and parameters, or see that dialog for more information."
 msgstr ""
+"Nejsou k dispozici žádná skenovací zařízení.<nl/><nl/>Pokud je váš skener "
+"typu, který dokáže SANE automaticky rozpoznat, zkontrolujte, zda je "
+"připojen, zapnutý a správně nastaven.<nl/><nl/>Pokud SANE nemůže skener "
+"automaticky rozpoznat (to se týká i některých síťových skenerů), musíte "
+"zadat zařízení, které chcete použít. Pomocí možnosti <interface>Přidat "
+"skenovací zařízení</interface> zadejte název podpůrné vrstvy a parametry, "
+"případně si v tomto dialogovém okně přečtěte další informace."
 
 #: kookaview.cpp:576
 #, kde-format
 msgid "No scanner connected"
-msgstr ""
+msgstr "Není připojen žádný skener"
 
 #: kookaview.cpp:635
 #, kde-format
@@ -2219,12 +2403,12 @@ msgstr "Žádný výběr"
 #: kookaview.cpp:639
 #, kde-format
 msgid "Gallery folder %1"
-msgstr ""
+msgstr "Složka galerie %1"
 
 #: kookaview.cpp:639
 #, kde-format
 msgid "Gallery image %1"
-msgstr ""
+msgstr "Obrázek v galerii %1"
 
 #: kookaview.cpp:685
 #, kde-format
@@ -2234,49 +2418,51 @@ msgstr "Spouštění OCR na výběru"
 #: kookaview.cpp:691
 #, kde-format
 msgid "Starting OCR on the image"
-msgstr ""
+msgstr "Spouštění OCR na obrázku"
 
 #: kookaview.cpp:698
 #, kde-format
 msgid "OCR File"
-msgstr ""
+msgstr "Soubor OCR"
 
 #: kookaview.cpp:708
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot load <filename>%1</filename> for OCR:<nl/>%2"
-msgstr ""
+msgstr "Nelze načíst soubor <filename>%1</filename> pro OCR:<nl/>%2"
 
 #: kookaview.cpp:710
 #, kde-format
 msgid "Cannot Read OCR File"
-msgstr ""
+msgstr "Nelze načíst soubor OCR"
 
 #: kookaview.cpp:714
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Starting OCR on file <filename>%1</filename>"
-msgstr ""
+msgstr "Spouštění OCR u souboru <filename>%1</filename>"
 
 #: kookaview.cpp:730
 #, kde-format
 msgid "OCR finished"
-msgstr ""
+msgstr "OCR dokončeno"
 
 #: kookaview.cpp:737
 #, kde-format
 msgid "There is no OCR result text to spell check."
 msgstr ""
+"Neexistuje žádný text z výsledků OCR, který by bylo možné zkontrolovat, zda "
+"neobsahuje pravopisné chyby."
 
 #: kookaview.cpp:738
 #, kde-format
 msgid "OCR Spell Check not possible"
-msgstr ""
+msgstr "Kontrola pravopisu z OCR není možná"
 
 #: kookaview.cpp:743
 #, kde-format
 msgid "OCR Spell Check"
-msgstr ""
+msgstr "Kontrola pravopisu z OCR"
 
 #: kookaview.cpp:759
 #, kde-format
@@ -2284,6 +2470,8 @@ msgid ""
 "No OCR engine is configured.\n"
 "Please select and configure one in order to perform OCR."
 msgstr ""
+"Není nastaveno žádné jádro OCR.\n"
+"Chcete-li provést OCR, vyberte a nastavte prosím jedno z nich."
 
 #: kookaview.cpp:761
 #, kde-format
@@ -2305,6 +2493,11 @@ msgid ""
 ">libkookascan reported error: <message>%2</message><nl/>SANE reported error: "
 "<message>%1</message>"
 msgstr ""
+"Při náhledu nebo skenování došlo k problému.<nl/>Zkontrolujte, zda je skener "
+"stále připojen a zapnutý, <nl/>a zda je v případě potřeby vložen nosič.<nl/"
+"><nl/>Pokus o použití skeneru: <icode>%3</icode><nl/>Knihovna libkookascan "
+"nahlásila chybu: <message>%2</message><nl/>SANE nahlásilo chybu: <message>"
+"%1</message>"
 
 #: kookaview.cpp:900
 #, kde-format
@@ -2319,12 +2512,12 @@ msgstr "S obrázkem nelze manipulovat, je pouze ke čtení"
 #: kookaview.cpp:962
 #, kde-format
 msgid "Loaded image %1"
-msgstr ""
+msgstr "Načtený obrázek %1"
 
 #: kookaview.cpp:963
 #, kde-format
 msgid "Unloaded image"
-msgstr ""
+msgstr "Nenačtený obrázek"
 
 #: kookaview.cpp:980
 #, kde-format
@@ -2334,7 +2527,7 @@ msgstr "Načítání %1..."
 #: main.cpp:45
 #, kde-format
 msgid "Scanning, image gallery and OCR"
-msgstr ""
+msgstr "Skenování, galerie obrázků a OCR"
 
 #: main.cpp:48
 #, kde-format
@@ -2348,6 +2541,14 @@ msgid ""
 "www.gnu.org/software/ocrad/ocrad.html\">OCRAD</a> programs, or the "
 "commercial <a href=\"http://www.rerecognition.com/\">KADMOS</a> library."
 msgstr ""
+"Kooka umožňuje přístup ke skenerům pomocí knihovny <a href=\"http://www.sane-"
+"project.org/\">SANE</a>.\n"
+"\n"
+"Kooka umožňuje skenovat, ukládat a prohlížet obrázky v jakémkoli formátu "
+"podporovaném prostředím KDE a dokáže provádět optické rozpoznávání znaků "
+"(OCR) pomocí open-source <a href=\"http://jocr.sourceforge.net/\">GOCR</a> "
+"nebo <a href=\"http://www.gnu.org/software/ocrad/ocrad.html \">OCRAD</a> "
+"nebo komerční knihovny <a href=\"http://www.rerecognition.com/\">KADMOS</a>."
 
 #: main.cpp:58
 #, kde-format
@@ -2364,11 +2565,23 @@ msgid ""
 "the Qt GPL licence, so if you wish to do this then you must have a\n"
 "commercial Qt development licence.\n"
 msgstr ""
+"Tento program je distribuován v souladu s podmínkami licence GPL v2, jak ji "
+"zveřejnila\n"
+"Free Software Foundation.\n"
+"\n"
+"Jako zvláštní výjimka je uděleno povolení propojit tento program\n"
+"s jakoukoli verzí OCR/ICR jádra KADMOS společnosti reRecognition GmbH\n"
+"(http://www.rerecognition.com) a distribuovat výsledný spustitelný soubor\n"
+"bez zahrnutí zdrojového kódu KADMOS do zdrojové distribuce.\n"
+"\n"
+"Upozorňujeme, že propojení s KADMOS není povoleno podle podmínek\n"
+"licence Qt GPL, takže pokud si to přejete provést, musíte mít\n"
+"komerční vývojovou licenci Qt.\n"
 
 #: main.cpp:71
 #, kde-format
 msgid "(C) 2000-2024, the Kooka developers and contributors"
-msgstr ""
+msgstr "(C) 2000–2024, vývojáři a přispěvatelé projektu Kooka"
 
 #: main.cpp:82
 #, kde-format
@@ -2423,7 +2636,7 @@ msgstr "Ivan Shvedunov"
 #: main.cpp:98
 #, kde-format
 msgid "Original kscan application"
-msgstr ""
+msgstr "Původní aplikace kscan"
 
 #: main.cpp:99
 #, kde-format
@@ -2433,7 +2646,7 @@ msgstr "Alex Kempshall"
 #: main.cpp:99
 #, kde-format
 msgid "Photocopy facility"
-msgstr ""
+msgstr "Kopírovací služba"
 
 #: main.cpp:115
 #, kde-format
@@ -2443,7 +2656,7 @@ msgstr "Režim galerie - nepřipojovat se ke skeneru"
 #: main.cpp:118
 #, kde-format
 msgid "The SANE device specification (e.g. 'umax:/dev/sg0')"
-msgstr ""
+msgstr "Specifikace zařízení SANE (např. 'umax:/dev/sg0')"
 
 #: main.cpp:118
 #, kde-format
@@ -2453,22 +2666,22 @@ msgstr "zařízení"
 #: newscanpresetdialog.cpp:53
 #, kde-format
 msgid "Edit Scan Preset"
-msgstr ""
+msgstr "Upravit přednastavení skenování"
 
 #: newscanpresetdialog.cpp:54
 #, kde-format
 msgid "Change the name and/or description of the scan preset."
-msgstr ""
+msgstr "Změnit název a/nebo popis přednastavení skenování."
 
 #: newscanpresetdialog.cpp:58
 #, kde-format
 msgid "Save Scan Preset"
-msgstr ""
+msgstr "Uložit přednastavení skenování"
 
 #: newscanpresetdialog.cpp:59
 #, kde-format
 msgid "Enter a name and description for the new scan preset."
-msgstr ""
+msgstr "Zadat název a popis nového přednastavení skenování."
 
 #: newscanpresetdialog.cpp:66
 #, kde-format
@@ -2510,7 +2723,7 @@ msgstr "Chyba při ukládání výsledků OCR"
 #: prefspages.cpp:78
 #, kde-format
 msgid "Hidden Messages"
-msgstr ""
+msgstr "Skryté zprávy"
 
 #: prefspages.cpp:82
 #, kde-format
@@ -2518,16 +2731,18 @@ msgid ""
 "Use this button to reenable all messages and questions which\n"
 "have been hidden by using \"Don't ask me again\"."
 msgstr ""
+"Pomocí tohoto tlačítka můžete znovu zobrazit všechny zprávy a otázky, které\n"
+"byly skryty pomocí funkce \"Neptat se mě znovu\"."
 
 #: prefspages.cpp:85
 #, kde-format
 msgid "Enable Messages/Questions"
-msgstr ""
+msgstr "Povolit zprávy/dotazy"
 
 #: prefspages.cpp:153
 #, kde-format
 msgid "%1 must be restarted for these settings to take effect."
-msgstr ""
+msgstr "Aby se tato nastavení projevila, je třeba %1 restartovat."
 
 #: prefspages.cpp:236
 #, kde-format
@@ -2537,7 +2752,7 @@ msgstr "Galerie obrázků"
 #: prefspages.cpp:250
 #, kde-format
 msgid "Not shown"
-msgstr ""
+msgstr "Není zobrazeno"
 
 #: prefspages.cpp:251
 #, kde-format
@@ -2552,7 +2767,7 @@ msgstr "Dole"
 #: prefspages.cpp:267
 #, kde-format
 msgid "Thumbnail View"
-msgstr "Pohled s miniaturami"
+msgstr "Zobrazení náhledů"
 
 # žádné parametry funkce v inspektoru funkcí
 #: prefspages.cpp:381
@@ -2684,7 +2899,7 @@ msgstr "Podobrázek %1"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to load the image <filename>%2</filename><nl/>%1"
-msgstr ""
+msgstr "Nelze načíst obrázek <filename>%2</filename><nl/>%1"
 
 #: scangallery.cpp:778
 #, kde-format
@@ -2700,7 +2915,7 @@ msgstr "Příchozí/"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not save the image<nl/><filename>%2</filename><nl/>%1"
-msgstr ""
+msgstr "Nelze uložit obrázek<nl/><filename>%2</filename><nl/>%1"
 
 #: scangallery.cpp:894
 #, kde-format
@@ -2730,6 +2945,8 @@ msgid ""
 "Do you really want to permanently delete the folder<nl/><filename>%1</"
 "filename><nl/>and all of its contents? It cannot be restored."
 msgstr ""
+"Opravdu chcete trvale smazat složku<nl/><filename>%1</filename><nl/>a "
+"veškerý její obsah? Nelze ji obnovit."
 
 #: scangallery.cpp:1120
 #, kde-kuit-format
@@ -2738,8 +2955,8 @@ msgid ""
 "Do you really want to permanently delete the image<nl/><filename>%1</"
 "filename>?<nl/>It cannot be restored."
 msgstr ""
-"Opravdu si přejete smazat obrázek<nl/><filename>%1</filename>?<nl/>Nebude "
-"možné jej obnovit."
+"Opravdu chcete trvale smazat obrázek<nl/><filename>%1</filename>?<nl/> Nelze "
+"jej obnovit."
 
 #: scangallery.cpp:1127
 #, kde-format
@@ -2765,7 +2982,7 @@ msgstr "Nová složka"
 #: scangallery.cpp:1176
 #, kde-format
 msgid "Name for the new folder:"
-msgstr ""
+msgstr "Název nové složky:"
 
 #: scangallery.cpp:1199
 #, kde-kuit-format
@@ -2786,7 +3003,7 @@ msgstr "Přednastavení skenování"
 #: scanpresetsdialog.cpp:76
 #, kde-format
 msgid "Saved scan preset sets:"
-msgstr ""
+msgstr "Uložené sady přednastavení skenování:"
 
 #: scanpresetsdialog.cpp:80
 #, kde-format
@@ -2797,6 +3014,8 @@ msgstr "Vybrat"
 #, kde-format
 msgid "Load the selected scan preset set to use as scanner settings"
 msgstr ""
+"Načíst vybranou sadu přednastavení skenování, kterou chcete použít jako "
+"nastavení skeneru"
 
 #: scanpresetsdialog.cpp:86
 #, kde-format
@@ -2807,11 +3026,12 @@ msgstr "Uložit..."
 #, kde-format
 msgid "Save the current scanner settings as a new scan preset set"
 msgstr ""
+"Uložit aktuální nastavení skeneru jako novou sadu přednastavení skenování"
 
 #: scanpresetsdialog.cpp:94
 #, kde-format
 msgid "Delete the selected scan preset set"
-msgstr ""
+msgstr "Smazat vybranou sadu přednastavení skenování"
 
 #: scanpresetsdialog.cpp:98
 #, kde-format
@@ -2821,12 +3041,12 @@ msgstr "Upravit..."
 #: scanpresetsdialog.cpp:100
 #, kde-format
 msgid "Change the name or description of the selected scan preset set"
-msgstr ""
+msgstr "Změnit název nebo popis vybrané sady přednastavení skenování"
 
 #: scanpresetsdialog.cpp:146
 #, kde-format
 msgid "No preset set selected."
-msgstr ""
+msgstr "Není vybráno žádné přednastavení."
 
 #: scanpresetsdialog.cpp:211
 #, kde-format
@@ -2843,25 +3063,25 @@ msgstr "Opravdu chcete smazat sadu <resource>%1</resource>?"
 #: scanpresetsdialog.cpp:289
 #, kde-format
 msgid "Delete Scan Preset Set"
-msgstr ""
+msgstr "Odstranit sadu přednastavení skenování"
 
 #: statusbarmanager.cpp:52
 #, kde-format
 msgctxt "@info:status"
 msgid "Ready"
-msgstr "Připraven"
+msgstr "Připraveno"
 
 #: statusbarmanager.cpp:59
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The size of the image being viewed in the gallery"
-msgstr ""
+msgstr "Velikost obrázku zobrazeného v galerii"
 
 #: statusbarmanager.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The size of the selected area that will be scanned"
-msgstr ""
+msgstr "Velikost vybrané oblasti, která bude naskenována"
 
 #: statusbarmanager.cpp:75
 #, kde-format
@@ -2870,6 +3090,9 @@ msgid ""
 "<qt>This is the uncompressed size of the scanned image. It tries to warn you "
 "if you try to produce too big an image by changing its background color."
 msgstr ""
+"<qt>Toto je velikost naskenovaného obrázku v nekomprimované podobě. Pokud se "
+"pokusíte vytvořit příliš velký obrázek, program se vás pokusí varovat změnou "
+"barvy pozadí."
 
 #: statusbarmanager.cpp:108
 #, kde-format
@@ -2886,7 +3109,7 @@ msgstr "Skenovat: %1"
 #: thumbview.cpp:96
 #, kde-format
 msgid "Thumbnails"
-msgstr "Miniatury"
+msgstr "Náhledy"
 
 #: thumbview.cpp:107
 #, kde-format
